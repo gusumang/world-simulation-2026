@@ -1,0 +1,409 @@
+{
+  "ideologies": [
+    {
+      "id": "tribal_tradition",
+      "nameKo": "부족 전통주의",
+      "category": "ideology",
+      "stages": [
+        "Prehistory"
+      ],
+      "natural": true,
+      "shape": {
+        "centralization": 0.2,
+        "hierarchy": 0.3,
+        "participation": 0.6,
+        "stateControl": 0.3
+      }
+    },
+    {
+      "id": "divine_kingship",
+      "nameKo": "왕권신수",
+      "category": "ideology",
+      "stages": [
+        "Medieval",
+        "EarlyModern"
+      ],
+      "natural": true,
+      "shape": {
+        "centralization": 0.7,
+        "hierarchy": 0.8,
+        "participation": 0.1,
+        "tolerance": 0.3
+      }
+    },
+    {
+      "id": "feudalism",
+      "nameKo": "봉건주의",
+      "category": "ideology",
+      "stages": [
+        "Medieval"
+      ],
+      "natural": true,
+      "shape": {
+        "centralization": 0.25,
+        "hierarchy": 0.85,
+        "participation": 0.15
+      }
+    },
+    {
+      "id": "conservatism",
+      "nameKo": "보수주의",
+      "category": "ideology",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "hierarchy": 0.6,
+        "participation": 0.45,
+        "stateControl": 0.45,
+        "tolerance": 0.4
+      }
+    },
+    {
+      "id": "liberalism",
+      "nameKo": "자유주의",
+      "category": "ideology",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "hierarchy": 0.35,
+        "openness": 0.65,
+        "participation": 0.75,
+        "stateControl": 0.25,
+        "tolerance": 0.7
+      }
+    },
+    {
+      "id": "social_democracy",
+      "nameKo": "사회민주주의",
+      "category": "ideology",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "hierarchy": 0.3,
+        "participation": 0.75,
+        "stateControl": 0.55,
+        "tolerance": 0.65
+      }
+    },
+    {
+      "id": "socialism",
+      "nameKo": "사회주의",
+      "category": "ideology",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "centralization": 0.65,
+        "hierarchy": 0.25,
+        "participation": 0.5,
+        "stateControl": 0.75
+      }
+    },
+    {
+      "id": "communism",
+      "nameKo": "공산주의",
+      "category": "ideology",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "centralization": 0.85,
+        "hierarchy": 0.3,
+        "participation": 0.2,
+        "stateControl": 0.9,
+        "tolerance": 0.3
+      }
+    },
+    {
+      "id": "anarchism",
+      "nameKo": "무정부주의",
+      "category": "ideology",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "centralization": 0.1,
+        "hierarchy": 0.1,
+        "participation": 0.8,
+        "stateControl": 0.2
+      }
+    },
+    {
+      "id": "fascism",
+      "nameKo": "파시즘",
+      "category": "ideology",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": false,
+      "shape": {
+        "centralization": 0.9,
+        "expansionism": 0.8,
+        "hierarchy": 0.7,
+        "participation": 0.1,
+        "stateControl": 0.6,
+        "tolerance": 0.2
+      }
+    },
+    {
+      "id": "nazism",
+      "nameKo": "나치즘",
+      "category": "ideology",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": false,
+      "shape": {
+        "centralization": 0.95,
+        "expansionism": 0.9,
+        "hierarchy": 0.95,
+        "participation": 0.05,
+        "stateControl": 0.65,
+        "tolerance": 0.05
+      }
+    },
+    {
+      "id": "communal_economy",
+      "nameKo": "공유 경제",
+      "category": "economy",
+      "stages": [
+        "Prehistory"
+      ],
+      "natural": true,
+      "shape": {
+        "commerce": 0.1,
+        "stateControl": 0.3
+      }
+    },
+    {
+      "id": "manorial_economy",
+      "nameKo": "장원 경제",
+      "category": "economy",
+      "stages": [
+        "Medieval"
+      ],
+      "natural": true,
+      "shape": {
+        "agrarian": 0.8,
+        "stateControl": 0.5
+      }
+    },
+    {
+      "id": "mercantilism",
+      "nameKo": "중상주의",
+      "category": "economy",
+      "stages": [
+        "EarlyModern",
+        "Modern"
+      ],
+      "natural": true,
+      "shape": {
+        "commerce": 0.4,
+        "openness": 0.4,
+        "stateControl": 0.6
+      }
+    },
+    {
+      "id": "capitalism",
+      "nameKo": "자본주의",
+      "category": "economy",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "commerce": 0.5,
+        "stateControl": 0.2
+      }
+    },
+    {
+      "id": "mixed_economy",
+      "nameKo": "혼합경제",
+      "category": "economy",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "commerce": 0.45,
+        "stateControl": 0.5
+      }
+    },
+    {
+      "id": "planned_economy",
+      "nameKo": "계획경제",
+      "category": "economy",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "industry": 0.5,
+        "stateControl": 0.9
+      }
+    },
+    {
+      "id": "tradition_first",
+      "nameKo": "전통 중시",
+      "category": "values",
+      "stages": [
+        "Prehistory",
+        "Medieval",
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "hierarchy": 0.65,
+        "tolerance": 0.35
+      }
+    },
+    {
+      "id": "individualism",
+      "nameKo": "개인주의",
+      "category": "values",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "hierarchy": 0.3,
+        "participation": 0.7,
+        "tolerance": 0.7
+      }
+    },
+    {
+      "id": "collectivism",
+      "nameKo": "집단주의",
+      "category": "values",
+      "stages": [
+        "Prehistory",
+        "Medieval",
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "centralization": 0.65,
+        "participation": 0.35,
+        "tolerance": 0.4
+      }
+    },
+    {
+      "id": "theocratic_faith",
+      "nameKo": "신정 종교",
+      "category": "religion",
+      "stages": [
+        "Prehistory",
+        "Medieval",
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "hierarchy": 0.7,
+        "tolerance": 0.25
+      }
+    },
+    {
+      "id": "secularism",
+      "nameKo": "세속주의",
+      "category": "religion",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "hierarchy": 0.35,
+        "tolerance": 0.7
+      }
+    },
+    {
+      "id": "nationalism",
+      "nameKo": "민족주의",
+      "category": "nationalism",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "expansionism": 0.7,
+        "openness": 0.3,
+        "tolerance": 0.35
+      }
+    },
+    {
+      "id": "cosmopolitanism",
+      "nameKo": "세계시민주의",
+      "category": "nationalism",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "natural": true,
+      "shape": {
+        "expansionism": 0.35,
+        "openness": 0.8,
+        "tolerance": 0.75
+      }
+    }
+  ],
+  "categories": [
+    "ideology",
+    "economy",
+    "values",
+    "religion",
+    "nationalism"
+  ]
+}

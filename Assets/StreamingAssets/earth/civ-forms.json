@@ -1,0 +1,240 @@
+{
+  "political": [
+    {
+      "id": "tribe",
+      "nameKo": "부족",
+      "stages": [
+        "Prehistory"
+      ],
+      "centralization": 0.15,
+      "participation": 0.6,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "chiefdom",
+      "nameKo": "족장제",
+      "stages": [
+        "Prehistory"
+      ],
+      "centralization": 0.35,
+      "participation": 0.35,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "kingdom",
+      "nameKo": "왕정",
+      "stages": [
+        "Medieval",
+        "EarlyModern"
+      ],
+      "centralization": 0.5,
+      "participation": 0.15,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "feudal_monarchy",
+      "nameKo": "봉건 왕정",
+      "stages": [
+        "Medieval"
+      ],
+      "centralization": 0.25,
+      "participation": 0.2,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "empire",
+      "nameKo": "제국",
+      "stages": [
+        "Medieval",
+        "EarlyModern",
+        "Modern"
+      ],
+      "centralization": 0.75,
+      "participation": 0.1,
+      "revolutionWeight": 0.5
+    },
+    {
+      "id": "theocracy",
+      "nameKo": "신정",
+      "stages": [
+        "Medieval",
+        "EarlyModern",
+        "Contemporary"
+      ],
+      "centralization": 0.6,
+      "participation": 0.15,
+      "revolutionWeight": 0.5
+    },
+    {
+      "id": "city_republic",
+      "nameKo": "도시 공화정",
+      "stages": [
+        "Medieval",
+        "EarlyModern"
+      ],
+      "centralization": 0.3,
+      "participation": 0.5,
+      "revolutionWeight": 0.5
+    },
+    {
+      "id": "absolute_monarchy",
+      "nameKo": "절대 왕정",
+      "stages": [
+        "EarlyModern"
+      ],
+      "centralization": 0.85,
+      "participation": 0.1,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "constitutional_monarchy",
+      "nameKo": "입헌 군주정",
+      "stages": [
+        "Modern",
+        "Contemporary"
+      ],
+      "centralization": 0.55,
+      "participation": 0.6,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "republic",
+      "nameKo": "공화정",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "centralization": 0.55,
+      "participation": 0.6,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "democracy",
+      "nameKo": "민주정",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "centralization": 0.5,
+      "participation": 0.85,
+      "revolutionWeight": 1.5
+    },
+    {
+      "id": "dictatorship",
+      "nameKo": "독재",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "centralization": 0.85,
+      "participation": 0.05,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "one_party",
+      "nameKo": "일당 국가",
+      "stages": [
+        "Modern",
+        "Contemporary",
+        "Future"
+      ],
+      "centralization": 0.85,
+      "participation": 0.2,
+      "revolutionWeight": 1
+    },
+    {
+      "id": "technocracy",
+      "nameKo": "기술 관료제",
+      "stages": [
+        "Future"
+      ],
+      "centralization": 0.7,
+      "participation": 0.4,
+      "revolutionWeight": 1
+    }
+  ],
+  "military": [
+    {
+      "id": "warband",
+      "nameKo": "전사 무리",
+      "stages": [
+        "Prehistory"
+      ],
+      "professionalism": 0.3,
+      "mobilization": 0.3
+    },
+    {
+      "id": "levy",
+      "nameKo": "징집민",
+      "stages": [
+        "Medieval",
+        "EarlyModern"
+      ],
+      "professionalism": 0.2,
+      "mobilization": 0.2
+    },
+    {
+      "id": "feudal_host",
+      "nameKo": "봉건군",
+      "stages": [
+        "Medieval"
+      ],
+      "professionalism": 0.45,
+      "mobilization": 0.15
+    },
+    {
+      "id": "mercenary",
+      "nameKo": "용병",
+      "stages": [
+        "Medieval",
+        "EarlyModern"
+      ],
+      "professionalism": 0.65,
+      "mobilization": 0.1
+    },
+    {
+      "id": "standing_army",
+      "nameKo": "상비군",
+      "stages": [
+        "EarlyModern",
+        "Modern",
+        "Contemporary"
+      ],
+      "professionalism": 0.7,
+      "mobilization": 0.15
+    },
+    {
+      "id": "conscription",
+      "nameKo": "징병제",
+      "stages": [
+        "Modern",
+        "Contemporary"
+      ],
+      "professionalism": 0.5,
+      "mobilization": 0.5
+    },
+    {
+      "id": "professional",
+      "nameKo": "직업군",
+      "stages": [
+        "Contemporary",
+        "Future"
+      ],
+      "professionalism": 0.85,
+      "mobilization": 0.1
+    },
+    {
+      "id": "automated",
+      "nameKo": "자동화군",
+      "stages": [
+        "Future"
+      ],
+      "professionalism": 0.95,
+      "mobilization": 0.05
+    }
+  ]
+}

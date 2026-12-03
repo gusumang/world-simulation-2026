@@ -1,0 +1,67 @@
+{
+  "interventions": [
+    { "id": "earthquake", "category": "NaturalDisaster", "nameKo": "지진" },
+    { "id": "volcano_eruption", "category": "NaturalDisaster", "nameKo": "화산" },
+    { "id": "tsunami", "category": "NaturalDisaster", "nameKo": "해일" },
+    { "id": "flood", "category": "NaturalDisaster", "nameKo": "홍수" },
+    { "id": "drought", "category": "NaturalDisaster", "nameKo": "가뭄" },
+    { "id": "wildfire", "category": "NaturalDisaster", "nameKo": "산불" },
+    { "id": "storm", "category": "NaturalDisaster", "nameKo": "폭풍" },
+    { "id": "extreme_cold", "category": "NaturalDisaster", "nameKo": "혹한(기후 급변)" },
+    { "id": "meteor_impact", "category": "NaturalDisaster", "nameKo": "운석 충돌", "extinctionClass": true },
+
+    { "id": "epidemic", "category": "DiseaseBio", "nameKo": "전염병" },
+    { "id": "crop_pest", "category": "DiseaseBio", "nameKo": "병충해" },
+    { "id": "locust_swarm", "category": "DiseaseBio", "nameKo": "메뚜기 떼" },
+    { "id": "mutant_pathogen", "category": "DiseaseBio", "nameKo": "돌연변이 병원균" },
+    { "id": "cure_breakthrough", "category": "DiseaseBio", "nameKo": "치료제 돌파구" },
+
+    { "id": "war_outbreak", "category": "ManMade", "nameKo": "전쟁 촉발" },
+    { "id": "rebellion_coup", "category": "ManMade", "nameKo": "반란/쿠데타" },
+    { "id": "assassination", "category": "ManMade", "nameKo": "암살" },
+    { "id": "massacre", "category": "ManMade", "nameKo": "대학살" },
+    { "id": "terrorism", "category": "ManMade", "nameKo": "테러" },
+    { "id": "nuclear_weapon", "category": "ManMade", "nameKo": "핵무기" },
+
+    { "id": "alien_arrival", "category": "Supernatural", "nameKo": "외계 존재·괴물 출현" },
+    { "id": "miracle", "category": "Supernatural", "nameKo": "기적" },
+    { "id": "curse", "category": "Supernatural", "nameKo": "저주" },
+    { "id": "immortal_being", "category": "Supernatural", "nameKo": "불사의 존재" },
+
+    { "id": "tech_advance_transfer", "category": "TechKnowledge", "nameKo": "기술을 앞당기거나 전수" },
+    { "id": "inventor_birth", "category": "TechKnowledge", "nameKo": "발명가 탄생" },
+    { "id": "knowledge_loss", "category": "TechKnowledge", "nameKo": "지식 소실" },
+    { "id": "future_tech_influx", "category": "TechKnowledge", "nameKo": "미래 기술 유입" },
+    { "id": "education_reform", "category": "TechKnowledge", "nameKo": "교육 개혁" },
+
+    { "id": "revolutionary_ideology", "category": "IdeologyReligion", "nameKo": "혁명 사상" },
+    { "id": "charisma_grant", "category": "IdeologyReligion", "nameKo": "카리스마 부여" },
+
+    { "id": "ore_spring_discovery", "category": "ResourceEnvironment", "nameKo": "광맥/샘 발견" },
+    { "id": "resource_depletion", "category": "ResourceEnvironment", "nameKo": "자원 고갈" },
+    { "id": "pollution", "category": "ResourceEnvironment", "nameKo": "오염" },
+
+    { "id": "person_birth_death", "category": "Person", "nameKo": "탄생/사망" },
+    { "id": "ability_grant_removal", "category": "Person", "nameKo": "능력 부여/박탈" },
+    { "id": "inspiration", "category": "Person", "nameKo": "영감" },
+    { "id": "illness_injury", "category": "Person", "nameKo": "병/부상" },
+    { "id": "betrayal_induce", "category": "Person", "nameKo": "배신 유도" },
+    { "id": "meeting_or_conflict", "category": "Person", "nameKo": "만남이나 갈등 만들기" },
+    { "id": "regime_change", "category": "Person", "nameKo": "정권 교체" },
+
+    { "id": "trade_route_toggle", "category": "SocialEconomic", "nameKo": "무역로 개설/차단" },
+    { "id": "mass_migration", "category": "SocialEconomic", "nameKo": "대량 이주" },
+    { "id": "alliance_treaty_toggle", "category": "SocialEconomic", "nameKo": "동맹/조약 성립이나 파기" },
+    { "id": "ceasefire", "category": "SocialEconomic", "nameKo": "종전" },
+    { "id": "inflation", "category": "SocialEconomic", "nameKo": "인플레이션" },
+    { "id": "birth_rate_up", "category": "SocialEconomic", "nameKo": "출산율 상승" },
+    { "id": "birth_rate_down", "category": "SocialEconomic", "nameKo": "출산율 하락" },
+
+    { "id": "region_era_advance", "category": "WorldRule", "nameKo": "일부 지역만 시대 앞당기기" },
+
+    { "id": "event_cancel", "category": "HistoryEdit", "nameKo": "사건 취소" },
+    { "id": "outcome_reverse", "category": "HistoryEdit", "nameKo": "결과 반전" },
+    { "id": "magnitude_adjust", "category": "HistoryEdit", "nameKo": "규모 조절" },
+    { "id": "nation_formation_block", "category": "HistoryEdit", "nameKo": "나라 생성 방해" }
+  ]
+}

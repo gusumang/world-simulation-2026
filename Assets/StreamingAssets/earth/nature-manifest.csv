@@ -1,0 +1,15 @@
+id,kind,biomes,source,size,status
+nature_conifer_01,tree,grass|tundra,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00043.glb,0.5,확인
+nature_conifer_snow_01,tree,tundra,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00044.glb,0.5,확인
+nature_broadleaf_01,tree,grass,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00023.glb,0.7,확인
+nature_tropical_01,tree,forest,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00024.glb,0.9,확인
+nature_palm_01,tree,forest|desert,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00025.glb,0.8,확인
+nature_acacia_01,tree,savanna,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00026.glb,1,확인
+nature_deadtree_01,tree,steppe|desert|tundra,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00027.glb,0.5,확인
+nature_bush_01,bush,forest|grass,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00028.glb,0.35,확인
+nature_drybush_01,bush,savanna|steppe|desert,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00029.glb,0.35,확인
+nature_grass_01,grass,grass|savanna|steppe|tundra,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00030.glb,0.2,확인
+nature_reeds_01,grass,forest,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00031.glb,0.25,확인
+nature_rock_grey_01,rock,forest|grass|steppe,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00032.glb,0.5,확인
+nature_rock_sandstone_01,rock,savanna|desert,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00033.glb,0.6,확인
+nature_rock_snow_01,rock,tundra|ice,ComfyUI_windows_portable/ComfyUI/output/3d/ComfyUI_00034.glb,0.5,확인

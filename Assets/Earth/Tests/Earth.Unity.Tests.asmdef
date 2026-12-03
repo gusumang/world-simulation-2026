@@ -1,0 +1,26 @@
+{
+    "name": "Earth.Unity.Tests",
+    "rootNamespace": "Earth.Unity.Tests",
+    "references": [
+        "Earth.Unity",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "Earth.Contracts.dll",
+        "Earth.Core.dll",
+        "Earth.Geo.dll",
+        "Earth.Stage.dll",
+        "Earth.Chronicle.dll",
+        "Newtonsoft.Json.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}

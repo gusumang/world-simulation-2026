@@ -1,0 +1,656 @@
+{
+  "magnitudes": {
+    "weak": 0.08,
+    "normal": 0.2,
+    "strong": 0.35,
+    "extreme": 0.55
+  },
+  "interventions": {
+    "earthquake": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "normal",
+          "sign": -1
+        }
+      ]
+    },
+    "volcano_eruption": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "strong",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "strong",
+          "sign": -1
+        }
+      ],
+      "conditions": [
+        "volcano"
+      ]
+    },
+    "tsunami": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "normal",
+          "sign": -1
+        }
+      ],
+      "conditions": [
+        "coast"
+      ]
+    },
+    "flood": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "strong",
+          "sign": -1
+        }
+      ]
+    },
+    "drought": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "strong",
+          "sign": -1
+        }
+      ]
+    },
+    "wildfire": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "weak",
+          "sign": -1
+        }
+      ],
+      "conditions": [
+        "not_desert"
+      ]
+    },
+    "storm": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Trade",
+          "mag": "weak",
+          "sign": -1
+        }
+      ]
+    },
+    "extreme_cold": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "strong",
+          "sign": -1
+        }
+      ],
+      "spread": 0.5
+    },
+    "meteor_impact": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "exact": -1.0
+        },
+        {
+          "variable": "Food",
+          "exact": -0.8
+        },
+        {
+          "variable": "Stability",
+          "exact": -0.5
+        }
+      ],
+      "spread": 0.5
+    },
+    "epidemic": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Stability",
+          "mag": "weak",
+          "sign": -1
+        }
+      ],
+      "lasting": [
+        {
+          "kind": "PopulationRate",
+          "mag": "strong",
+          "sign": -1,
+          "years": 5,
+          "disease": true
+        }
+      ]
+    },
+    "crop_pest": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Food",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Population",
+          "mag": "weak",
+          "sign": -1
+        }
+      ]
+    },
+    "locust_swarm": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Food",
+          "mag": "strong",
+          "sign": -1
+        }
+      ]
+    },
+    "mutant_pathogen": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Stability",
+          "mag": "weak",
+          "sign": -1
+        }
+      ],
+      "lasting": [
+        {
+          "kind": "PopulationRate",
+          "mag": "extreme",
+          "sign": -1,
+          "years": 10,
+          "disease": true
+        }
+      ]
+    },
+    "cure_breakthrough": {
+      "mode": "Custom",
+      "instant": [],
+      "conditions": [
+        "disease_active"
+      ]
+    },
+    "war_outbreak": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "rebellion_coup": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "assassination": {
+      "mode": "Custom",
+      "instant": [
+        {
+          "variable": "Stability",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Unrest",
+          "mag": "weak",
+          "sign": 1
+        }
+      ]
+    },
+    "massacre": {
+      "mode": "Custom",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "strong",
+          "sign": -1
+        }
+      ]
+    },
+    "terrorism": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Stability",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Unrest",
+          "mag": "weak",
+          "sign": 1
+        }
+      ],
+      "conditions": [
+        "min_stage_modern"
+      ]
+    },
+    "nuclear_weapon": {
+      "mode": "Custom",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "extreme",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "strong",
+          "sign": -1
+        },
+        {
+          "variable": "Stability",
+          "mag": "strong",
+          "sign": -1
+        }
+      ],
+      "spread": 0.3,
+      "lasting": [
+        {
+          "kind": "PopulationRate",
+          "mag": "extreme",
+          "sign": -1,
+          "years": 30,
+          "maxStageExclusive": "Modern",
+          "endsCiv": true
+        },
+        {
+          "kind": "VariablePush",
+          "mag": "strong",
+          "sign": -1,
+          "years": 30,
+          "variable": "Stability",
+          "maxStageExclusive": "Modern"
+        }
+      ]
+    },
+    "alien_arrival": {
+      "mode": "Custom",
+      "instant": [
+        {
+          "variable": "Faith",
+          "mag": "strong",
+          "sign": 1,
+          "maxStage": "Medieval"
+        },
+        {
+          "variable": "Stability",
+          "mag": "normal",
+          "sign": -1,
+          "maxStage": "Medieval"
+        }
+      ],
+      "lasting": [
+        {
+          "kind": "VariablePush",
+          "mag": "normal",
+          "sign": 1,
+          "years": 30,
+          "variable": "Technology",
+          "minStageExclusive": "Medieval"
+        }
+      ]
+    },
+    "miracle": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Food",
+          "mag": "weak",
+          "sign": 1
+        },
+        {
+          "variable": "Technology",
+          "mag": "weak",
+          "sign": 1
+        },
+        {
+          "variable": "Faith",
+          "mag": "normal",
+          "sign": 1
+        },
+        {
+          "variable": "Military",
+          "mag": "weak",
+          "sign": 1
+        },
+        {
+          "variable": "Trade",
+          "mag": "weak",
+          "sign": 1
+        },
+        {
+          "variable": "Stability",
+          "mag": "normal",
+          "sign": 1
+        },
+        {
+          "variable": "Unrest",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "FoodPrice",
+          "mag": "weak",
+          "sign": -1
+        }
+      ]
+    },
+    "curse": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Food",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Technology",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Faith",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Military",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Trade",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Stability",
+          "mag": "normal",
+          "sign": -1
+        },
+        {
+          "variable": "Unrest",
+          "mag": "weak",
+          "sign": 1
+        },
+        {
+          "variable": "FoodPrice",
+          "mag": "weak",
+          "sign": 1
+        }
+      ]
+    },
+    "immortal_being": {
+      "mode": "Inert"
+    },
+    "tech_advance_transfer": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Technology",
+          "mag": "normal",
+          "sign": 1
+        }
+      ]
+    },
+    "inventor_birth": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Technology",
+          "mag": "weak",
+          "sign": 1
+        }
+      ]
+    },
+    "knowledge_loss": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Technology",
+          "mag": "weak",
+          "sign": -1
+        }
+      ]
+    },
+    "future_tech_influx": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Technology",
+          "mag": "extreme",
+          "sign": 1
+        }
+      ]
+    },
+    "education_reform": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Technology",
+          "mag": "weak",
+          "sign": 1
+        }
+      ],
+      "lasting": [
+        {
+          "kind": "VariablePush",
+          "mag": "normal",
+          "sign": 1,
+          "years": 30,
+          "variable": "Technology"
+        }
+      ]
+    },
+    "revolutionary_ideology": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "charisma_grant": {
+      "mode": "Inert"
+    },
+    "ore_spring_discovery": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Trade",
+          "mag": "normal",
+          "sign": 1
+        },
+        {
+          "variable": "Food",
+          "mag": "weak",
+          "sign": 1
+        }
+      ]
+    },
+    "resource_depletion": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Food",
+          "mag": "normal",
+          "sign": -1
+        }
+      ]
+    },
+    "pollution": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "Population",
+          "mag": "weak",
+          "sign": -1
+        },
+        {
+          "variable": "Food",
+          "mag": "normal",
+          "sign": -1
+        }
+      ],
+      "eraFactor": {
+        "Prehistory": 1.0,
+        "Medieval": 0.8,
+        "EarlyModern": 0.7,
+        "Modern": 0.55,
+        "Contemporary": 0.4,
+        "Future": 0.4
+      }
+    },
+    "person_birth_death": {
+      "mode": "Inert"
+    },
+    "ability_grant_removal": {
+      "mode": "Inert"
+    },
+    "inspiration": {
+      "mode": "Inert"
+    },
+    "illness_injury": {
+      "mode": "Inert"
+    },
+    "betrayal_induce": {
+      "mode": "Inert"
+    },
+    "meeting_or_conflict": {
+      "mode": "Inert"
+    },
+    "regime_change": {
+      "mode": "Inert"
+    },
+    "trade_route_toggle": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "mass_migration": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "alliance_treaty_toggle": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "ceasefire": {
+      "mode": "Custom",
+      "instant": [],
+      "conditions": [
+        "at_war"
+      ]
+    },
+    "inflation": {
+      "mode": "Table",
+      "instant": [
+        {
+          "variable": "FoodPrice",
+          "mag": "strong",
+          "sign": 1
+        },
+        {
+          "variable": "Unrest",
+          "mag": "normal",
+          "sign": 1
+        }
+      ]
+    },
+    "birth_rate_up": {
+      "mode": "Table",
+      "instant": [],
+      "lasting": [
+        {
+          "kind": "PopulationRate",
+          "mag": "normal",
+          "sign": 1,
+          "years": 30
+        }
+      ]
+    },
+    "birth_rate_down": {
+      "mode": "Table",
+      "instant": [],
+      "lasting": [
+        {
+          "kind": "PopulationRate",
+          "mag": "normal",
+          "sign": -1,
+          "years": 30
+        }
+      ]
+    },
+    "region_era_advance": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "event_cancel": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "outcome_reverse": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "magnitude_adjust": {
+      "mode": "Custom",
+      "instant": []
+    },
+    "nation_formation_block": {
+      "mode": "Custom",
+      "instant": []
+    }
+  }
+}

@@ -1,0 +1,300 @@
+region,kind,latMin,latMax,lonMin,lonMax,note
+aegean,land,35,41.5,20.5,28,그리스와 아나톨리아 서해안
+afghanistan,land,29.5,38.5,60.5,75,
+africa,land,-35,37.5,-18,52,대륙 전체
+anatolia,land,36,42,26,45,
+angkor,land,11,15,102,106,캄보디아 중심
+arabia,land,12,32,35,60,아라비아 반도
+argentina,land,-22.20,-22.18,-62.81,-62.79,아르헨티나 칸 r542
+argentina,land,-25.10,-25.08,-59.73,-59.71,아르헨티나 칸 r556
+argentina,land,-26.68,-26.66,-64.65,-64.63,아르헨티나 칸 r563
+argentina,land,-28.09,-28.07,-56.57,-56.55,아르헨티나 칸 r568
+argentina,land,-28.62,-28.60,-69.22,-69.20,아르헨티나 칸 r571
+argentina,land,-29.94,-29.92,-61.40,-61.38,아르헨티나 칸 r577
+argentina,land,-31.52,-31.50,-66.15,-66.13,아르헨티나 칸 r579
+argentina,land,-34.68,-34.66,-63.25,-63.23,아르헨티나 칸 r591
+argentina,land,-36.88,-36.86,-67.29,-67.27,아르헨티나 칸 r594
+argentina,land,-36.97,-36.95,-59.82,-59.80,아르헨티나 칸 r595
+argentina,land,-39.25,-39.23,-71.42,-71.40,아르헨티나 칸 r596
+argentina,land,-40.04,-40.02,-65.09,-65.07,아르헨티나 칸 r597
+argentina,land,-43.21,-43.19,-68.96,-68.94,아르헨티나 칸 r599
+argentina,land,-47.51,-47.49,-68.61,-68.59,아르헨티나 칸 r602
+argentina,land,-50.85,-50.83,-71.68,-71.66,아르헨티나 칸 r603
+armenian_highlands,land,37,41.5,40,46,우라르투(반 호수)
+atlantic,sea,-40,65,-80,-6,해안 칸(양쪽 대서양 연안)
+balkans,land,40,46.5,13.5,29,
+baltic,sea,53,66,9.5,30.5,해안 칸
+bengal,land,21,27,86,92.5,
+black_sea,sea,40.5,47.5,27.5,42,해안 칸
+bolivia,land,-12.10,-12.08,-66.94,-66.92,볼리비아 칸 r496
+bolivia,land,-14.73,-14.71,-63.86,-63.84,볼리비아 칸 r508
+bolivia,land,-16.84,-16.82,-68.87,-68.85,볼리비아 칸 r519
+bolivia,land,-17.54,-17.52,-60.96,-60.94,볼리비아 칸 r521
+bolivia,land,-19.39,-19.37,-65.88,-65.86,볼리비아 칸 r530
+brazil,land,4.08,4.10,-64.39,-64.37,브라질 칸 r426
+brazil,land,1.62,1.64,-52.79,-52.77,브라질 칸 r435
+brazil,land,1.44,1.46,-61.23,-61.21,브라질 칸 r437
+brazil,land,-0.23,-0.21,-66.06,-66.04,브라질 칸 r442
+brazil,land,-0.76,-0.74,-57.89,-57.87,브라질 칸 r445
+brazil,land,-2.34,-2.32,-51.12,-51.10,브라질 칸 r454
+brazil,land,-2.95,-2.93,-62.98,-62.96,브라질 칸 r457
+brazil,land,-3.75,-3.73,-55.34,-55.32,브라질 칸 r459
+brazil,land,-3.75,-3.73,-47.60,-47.58,브라질 칸 r460
+brazil,land,-4.27,-4.25,-43.74,-43.72,브라질 칸 r462
+brazil,land,-4.71,-4.69,-67.82,-67.80,브라질 칸 r464
+brazil,land,-5.50,-5.48,-60.08,-60.06,브라질 칸 r469
+brazil,land,-5.68,-5.66,-40.13,-40.11,브라질 칸 r472
+brazil,land,-6.47,-6.45,-72.48,-72.46,브라질 칸 r473
+brazil,land,-6.73,-6.71,-52.44,-52.42,브라질 칸 r474
+brazil,land,-7.44,-7.42,-64.92,-64.90,브라질 칸 r479
+brazil,land,-7.88,-7.86,-36.97,-36.95,브라질 칸 r480
+brazil,land,-8.40,-8.38,-57.27,-57.25,브라질 칸 r483
+brazil,land,-8.40,-8.38,-44.44,-44.42,브라질 칸 r484
+brazil,land,-8.93,-8.91,-49.27,-49.25,브라질 칸 r485
+brazil,land,-9.46,-9.44,-69.84,-69.82,브라질 칸 r487
+brazil,land,-10.16,-10.14,-62.02,-62.00,브라질 칸 r490
+brazil,land,-11.13,-11.11,-54.28,-54.26,브라질 칸 r492
+brazil,land,-11.30,-11.28,-40.40,-40.38,브라질 칸 r493
+brazil,land,-12.27,-12.25,-46.81,-46.79,브라질 칸 r497
+brazil,land,-12.89,-12.87,-59.03,-59.01,브라질 칸 r500
+brazil,land,-13.85,-13.83,-51.38,-51.36,브라질 칸 r501
+brazil,land,-14.56,-14.54,-43.91,-43.89,브라질 칸 r506
+brazil,land,-15.70,-15.68,-56.13,-56.11,브라질 칸 r513
+brazil,land,-16.75,-16.73,-48.66,-48.64,브라질 칸 r517
+brazil,land,-16.75,-16.73,-40.92,-40.90,브라질 칸 r518
+brazil,land,-18.60,-18.58,-53.32,-53.30,브라질 칸 r525
+brazil,land,-19.04,-19.02,-45.84,-45.83,브라질 칸 r527
+brazil,land,-20.44,-20.42,-57.89,-57.87,브라질 칸 r535
+brazil,land,-20.88,-20.86,-42.86,-42.84,브라질 칸 r537
+brazil,land,-21.32,-21.30,-50.68,-50.66,브라질 칸 r538
+brazil,land,-23.17,-23.15,-47.78,-47.76,브라질 칸 r547
+brazil,land,-23.70,-23.68,-54.63,-54.61,브라질 칸 r552
+brazil,land,-27.30,-27.28,-51.21,-51.19,브라질 칸 r565
+brazil,land,-31.52,-31.50,-54.02,-54.00,브라질 칸 r580
+canada_east,land,45.5,56,-96,-60,캐나다 동부·중부
+caribbean,land,17,23.5,-85,-68,큰 섬들(쿠바·히스파니올라·자메이카·푸에르토리코)
+central_andes,land,-18,-8,-80,-66,페루·볼리비아 고원
+central_europe,land,45,55,8,24,
+central_italy,land,41.2,44.6,10.5,14.2,이탈리아 중부(교황령 칸 r613)
+central_mexico,land,17,22,-101,-96,
+central_plain,land,32,38,110,119,중원
+central_vietnam,land,11,17,106,109.5,
+chao_phraya,land,13,18,99,101.5,
+chile,land,-23.35,-23.32,-68.26,-68.24,칠레 칸 r549
+chile,land,-33.98,-33.96,-70.10,-70.08,칠레 칸 r590
+chile,land,-46.46,-46.44,-72.48,-72.46,칠레 칸 r601
+chile,land,-54.19,-54.17,-68.87,-68.85,칠레 칸 r604
+colombia,land,9.17,9.19,-74.23,-74.21,콜롬비아 칸 r401
+colombia,land,5.31,5.33,-71.77,-71.75,콜롬비아 칸 r419
+colombia,land,4.52,4.54,-75.90,-75.88,콜롬비아 칸 r423
+colombia,land,2.67,2.69,-68.96,-68.94,콜롬비아 칸 r431
+colombia,land,0.91,0.93,-73.62,-73.60,콜롬비아 칸 r438
+colombia,land,-1.90,-1.88,-70.63,-70.61,콜롬비아 칸 r451
+cuba,land,19.5,23.5,-85.2,-74,쿠바(칸 r607)
+deccan,land,12,22,73,82,
+denmark,land,56.11,56.13,10.23,10.25,덴마크 칸 r618
+dnieper_steppe,land,45,52.5,28,36,드네프르 초원(페체네그)
+east_europe,land,45,60,22,45,
+ecuador,land,-0.49,-0.47,-78.19,-78.17,에콰도르 칸 r443
+ecuador,land,-4.89,-4.87,-79.07,-79.05,에콰도르 칸 r466
+england,land,50,55.8,-6,2,
+ethiopian_highlands,land,6,15,35,42,
+eurasia,land,0,78,-10,180,대륙 전체
+europe,land,36,71,-10,40,대륙 전체
+fergana,land,40,42,69.5,73.5,페르가나(대완)
+fez,land,31,35.5,-7.5,-4,모로코 북부(페스)
+fiji,land,-17.54,-17.52,178.36,178.38,피지 칸 r620
+france,land,42.5,51,-5,8,
+gandhara,land,33,35.5,70.5,73.5,
+gangetic_plain,land,24,30,77,88,
+gaul,land,42.5,51.5,-5,8.5,
+georgia,land,42.84,42.86,44.33,44.35,그루지야 칸 r192
+germany,land,47,55,6,15,
+gulf_mexico,land,17,21,-97,-92,멕시코만 연안(올멕)
+hispaniola,land,17.4,20.2,-74.6,-68.2,히스파니올라(칸 r608)
+iberia,land,36,44,-9.5,3.5,
+ife,land,8.74,8.76,2.76,2.78,이페 칸 r404
+ifriqiya,land,33,37.5,7,11.5,튀니지(이프리키야)
+indian_ocean,sea,-40,25,35,99,해안 칸
+indian_ocean,sea,-40,-5,99,115,자바 남쪽까지
+indochina,land,8,23,97,110,
+indus_plain,land,24,32,67,75,
+irrawaddy,land,16,25,94,97,
+italy,land,37.5,46.5,7,18.5,
+jamaica,land,17.6,18.7,-78.5,-76,자메이카(칸 r609)
+japan_islands,land,31,45.5,129.5,146,
+java,land,-8.8,-5.8,105,114.5,
+judea,land,29.5,32.6,33.5,35.7,유대·팔레스타인 남부
+kazakhstan,land,53.47,53.49,74.30,74.32,카자흐스탄 칸 r113
+kazakhstan,land,52.50,52.52,61.91,61.93,카자흐스탄 칸 r124
+kazakhstan,land,50.66,50.68,69.56,69.58,카자흐스탄 칸 r135
+kazakhstan,land,49.60,49.62,57.69,57.71,카자흐스탄 칸 r141
+kazakhstan,land,49.08,49.10,77.11,77.13,카자흐스탄 칸 r148
+kazakhstan,land,48.46,48.48,52.42,52.44,카자흐스탄 칸 r152
+kazakhstan,land,48.11,48.13,64.81,64.83,카자흐스탄 칸 r154
+kazakhstan,land,47.49,47.51,84.85,84.87,카자흐스탄 칸 r160
+kazakhstan,land,46.44,46.46,72.19,72.21,카자흐스탄 칸 r168
+kazakhstan,land,45.39,45.41,60.06,60.08,카자흐스탄 칸 r174
+kazakhstan,land,45.03,45.05,80.10,80.12,카자흐스탄 칸 r178
+kazakhstan,land,43.98,44.00,54.61,54.63,카자흐스탄 칸 r186
+kazakhstan,land,43.89,43.91,67.09,67.11,카자흐스탄 칸 r188
+kerala,land,8,12.8,74,76.85,케랄라(칸 r611)
+khwarazm,land,40,44,58,63,호라즘(아무다리야 하류)
+kievan_rus,land,51.98,52.00,29.83,29.85,키예프 칸 r127
+kilwa,land,-9.46,-9.44,36.24,36.26,킬와 칸 r488
+kongo,land,-9.02,-9.00,15.41,15.43,콩고 칸 r486
+korean_peninsula_north,land,38,42,124,131,
+korean_peninsula_south,land,34,38,125.5,129.6,
+kosala,land,26,28,80.5,84,코살라(아요디아)
+lake_chad,land,10,16,12,19,
+levant,land,29.5,37,34,38.5,
+liaodong,land,38.7,42.5,120,125,
+liaoxi,land,40.5,45,116,122.5,요서(오환)
+libya,land,27,33.5,10,25,트리폴리타니아·키레나이카
+low_countries,land,49.4,51.6,2.5,6.5,벨기에(칸 r145)
+lower_danube,land,43.5,45.5,24,28.5,다뉴브 하류(트라키아 북부·왈라키아)
+malacca_strait,land,-1,7,98,104.5,말레이 반도와 수마트라 동해안
+malwa,land,20.51,20.53,75.53,75.55,말와(파라마라) 칸 r343
+manchuria,land,41,50,120,132,
+mediterranean,sea,30,46,-5.5,27,해안 칸
+mediterranean,sea,30,40.5,27,36.5,동지중해(흑해 제외)
+mekong_delta,land,8.5,11.5,104.5,107,
+mesopotamia,land,30,37,41,48.5,
+middle_east,land,12,42,26,63,
+mississippi,land,29,42,-95,-87,
+mongolian_steppe,land,41,52,88,120,
+muscovy,land,57.87,57.89,39.85,39.87,모스크바 칸 r089
+natal,land,-31.5,-26.5,28.5,33,
+navarre,land,41.9,43.3,-2.5,-1,나바라(칸 r614)
+nepal,land,29.21,29.23,87.05,87.07,네팔(티베트 칸) 칸 r286
+netherlands,land,52.42,52.44,6.10,6.12,네덜란드 칸 r619
+new_zealand,land,-39.87,-39.85,174.85,174.87,뉴질랜드 칸 r598
+new_zealand,land,-45.14,-45.12,169.14,169.16,뉴질랜드 칸 r600
+niger_bend,land,16.56,16.58,1.44,1.46,니제르 만곡부(가오) 칸 r364
+nile,land,22,31.5,29.5,33.5,이집트 나일강
+normandy,land,47.67,47.69,0.03,0.05,노르망디(노르만) 칸 r158
+north_africa,land,27,37.5,-10,25,마그레브와 리비아
+north_america_east,land,25,50,-95,-65,
+north_sea,sea,51,61,-4,9,해안 칸
+norway,land,78.52,78.54,15.94,15.96,노르웨이 칸 r003
+norway,land,61.12,61.14,8.82,8.84,노르웨이 칸 r071
+nubia,land,14,22,29,35.5,
+pacific,sea,-50,60,120,-70,해안 칸(날짜변경선을 넘음)
+palestine,land,31.35,32.55,34.9,35.57,요르단강 서안·가자(칸 r612)
+pannonia,land,45,48.5,16,22.5,
+papua_new_guinea,land,-5.59,-5.57,150.59,150.61,파푸아뉴기니 칸 r471
+papua_new_guinea,land,-7.09,-7.07,144.97,144.99,파푸아뉴기니 칸 r476
+persia,land,25,39,44,63,
+peruvian_coast,land,-18,-3.5,-81.5,-75,
+philippines,land,15.94,15.96,121.41,121.43,필리핀 칸 r370
+philippines,land,11.55,11.57,124.93,124.95,필리핀 칸 r392
+poland_lithuania,land,53.21,53.23,22.09,22.11,폴란드·리투아니아 칸 r117
+poland_lithuania,land,51.01,51.03,16.21,16.23,폴란드·리투아니아 칸 r133
+pontic_steppe,land,44,52,28,46,
+portugal,land,39.58,39.60,-7.96,-7.94,포르투갈 칸 r615
+red_river,land,20,23,103.5,107,
+russia_europe,land,73.86,73.88,57.43,57.45,러시아 유럽 칸 r008
+russia_europe,land,67.89,67.91,35.10,35.12,러시아 유럽 칸 r026
+russia_europe,land,66.30,66.32,-175.84,-175.82,러시아 유럽 칸 r037
+russia_europe,land,65.86,65.88,48.81,48.83,러시아 유럽 칸 r042
+russia_europe,land,65.25,65.27,29.83,29.85,러시아 유럽 칸 r044
+russia_europe,land,64.19,64.21,57.60,57.62,러시아 유럽 칸 r050
+russia_europe,land,62.70,62.72,37.12,37.14,러시아 유럽 칸 r059
+russia_europe,land,61.65,61.67,44.95,44.97,러시아 유럽 칸 r067
+russia_europe,land,59.62,59.64,52.42,52.44,러시아 유럽 칸 r079
+russia_europe,land,59.36,59.38,32.38,32.40,러시아 유럽 칸 r081
+russia_europe,land,57.34,57.36,59.27,59.29,러시아 유럽 칸 r092
+russia_europe,land,56.28,56.30,47.06,47.08,러시아 유럽 칸 r098
+russia_europe,land,54.79,54.81,34.58,34.59,러시아 유럽 칸 r107
+russia_europe,land,54.09,54.11,54.35,54.37,러시아 유럽 칸 r110
+russia_europe,land,52.86,52.88,42.05,42.07,러시아 유럽 칸 r121
+russia_europe,land,51.71,51.73,48.81,48.83,러시아 유럽 칸 r130
+russia_siberia,land,74.83,74.85,103.39,103.41,러시아 시베리아 칸 r007
+russia_siberia,land,72.46,72.48,91.53,91.55,러시아 시베리아 칸 r010
+russia_siberia,land,71.58,71.60,118.42,118.44,러시아 시베리아 칸 r012
+russia_siberia,land,70.35,70.37,146.37,146.39,러시아 시베리아 칸 r015
+russia_siberia,land,70.08,70.10,80.81,80.83,러시아 시베리아 칸 r016
+russia_siberia,land,69.56,69.58,105.06,105.08,러시아 시베리아 칸 r017
+russia_siberia,land,69.20,69.22,136.00,136.02,러시아 시베리아 칸 r020
+russia_siberia,land,68.76,68.78,66.22,66.24,러시아 시베리아 칸 r021
+russia_siberia,land,68.32,68.34,156.39,156.41,러시아 시베리아 칸 r024
+russia_siberia,land,68.15,68.17,125.19,125.21,러시아 시베리아 칸 r025
+russia_siberia,land,67.53,67.55,92.23,92.25,러시아 시베리아 칸 r029
+russia_siberia,land,67.45,67.47,175.55,175.57,러시아 시베리아 칸 r030
+russia_siberia,land,67.01,67.03,165.88,165.90,러시아 시베리아 칸 r033
+russia_siberia,land,66.39,66.41,113.59,113.61,러시아 시베리아 칸 r036
+russia_siberia,land,66.04,66.06,79.49,79.51,러시아 시베리아 칸 r039
+russia_siberia,land,66.04,66.06,145.32,145.34,러시아 시베리아 칸 r040
+russia_siberia,land,64.99,65.01,133.45,133.47,러시아 시베리아 칸 r045
+russia_siberia,land,64.81,64.83,101.02,101.04,러시아 시베리아 칸 r046
+russia_siberia,land,64.37,64.39,68.59,68.61,러시아 시베리아 칸 r049
+russia_siberia,land,64.02,64.04,154.99,155.01,러시아 시베리아 칸 r051
+russia_siberia,land,63.58,63.60,121.76,121.78,러시아 시베리아 칸 r053
+russia_siberia,land,63.23,63.25,88.36,88.38,러시아 시베리아 칸 r055
+russia_siberia,land,63.23,63.25,172.56,172.58,러시아 시베리아 칸 r056
+russia_siberia,land,62.61,62.63,163.69,163.71,러시아 시베리아 칸 r061
+russia_siberia,land,62.17,62.19,109.28,109.30,러시아 시베리아 칸 r063
+russia_siberia,land,62.08,62.10,141.54,141.56,러시아 시베리아 칸 r064
+russia_siberia,land,61.73,61.75,76.50,76.52,러시아 시베리아 칸 r066
+russia_siberia,land,61.21,61.23,129.50,129.52,러시아 시베리아 칸 r068
+russia_siberia,land,61.12,61.14,150.06,150.08,러시아 시베리아 칸 r070
+russia_siberia,land,60.85,60.87,96.45,96.47,러시아 시베리아 칸 r072
+russia_siberia,land,60.59,60.61,64.11,64.13,러시아 시베리아 칸 r073
+russia_siberia,land,59.98,60.00,116.84,116.86,러시아 시베리아 칸 r076
+russia_siberia,land,59.54,59.56,84.15,84.17,러시아 시베리아 칸 r080
+russia_siberia,land,59.10,59.12,136.97,136.99,러시아 시베리아 칸 r082
+russia_siberia,land,58.83,58.85,104.10,104.12,러시아 시베리아 칸 r083
+russia_siberia,land,58.31,58.33,71.66,71.68,러시아 시베리아 칸 r085
+russia_siberia,land,58.04,58.06,124.40,124.42,러시아 시베리아 칸 r088
+russia_siberia,land,57.60,57.62,91.70,91.72,러시아 시베리아 칸 r091
+russia_siberia,land,56.81,56.83,111.74,111.76,러시아 시베리아 칸 r093
+russia_siberia,land,56.37,56.39,79.22,79.24,러시아 시베리아 칸 r097
+russia_siberia,land,56.02,56.04,132.13,132.15,러시아 시베리아 칸 r099
+russia_siberia,land,55.76,55.78,159.03,159.05,러시아 시베리아 칸 r101
+russia_siberia,land,55.67,55.69,99.26,99.28,러시아 시베리아 칸 r102
+russia_siberia,land,55.32,55.34,66.74,66.76,러시아 시베리아 칸 r103
+russia_siberia,land,54.97,54.99,119.39,119.41,러시아 시베리아 칸 r106
+russia_siberia,land,54.53,54.55,86.78,86.80,러시아 시베리아 칸 r109
+russia_siberia,land,53.82,53.84,106.82,106.84,러시아 시베리아 칸 r112
+russia_siberia,land,53.30,53.32,127.12,127.14,러시아 시베리아 칸 r116
+russia_siberia,land,52.77,52.79,94.34,94.36,러시아 시베리아 칸 r123
+russia_siberia,land,52.15,52.17,136.97,136.99,러시아 시베리아 칸 r126
+russia_siberia,land,51.98,52.00,114.47,114.49,러시아 시베리아 칸 r128
+russia_siberia,land,51.71,51.73,81.95,81.97,러시아 시베리아 칸 r131
+russia_siberia,land,50.04,50.06,89.59,89.61,러시아 시베리아 칸 r140
+russia_siberia,land,49.52,49.54,130.02,130.04,러시아 시베리아 칸 r143
+russia_siberia,land,49.34,49.36,109.81,109.83,러시아 시베리아 칸 r146
+russia_siberia,land,48.11,48.13,136.53,136.55,러시아 시베리아 칸 r155
+russia_siberia,land,45.03,45.05,132.13,132.15,러시아 시베리아 칸 r180
+sahara,land,16,32,-15,33,
+sahel,land,10,18,-17,35,
+samoa,land,-13.76,-13.74,-172.23,-172.21,사모아 칸 r621
+scotland,land,56.72,56.74,-4.27,-4.25,스코틀랜드 칸 r617
+serbia,land,45.03,45.05,17.61,17.63,세르비아(베오그라드) 칸 r177
+siberia,land,50,78,60,180,
+sindh,land,23.5,28.5,66.5,71,
+singapore,land,1.15,1.47,103.55,104.1,싱가포르(칸 r610)
+sogdia,land,37,40,63,69,소그디아(사마르칸트)
+south_africa,land,-35,-22,16,33,
+south_america,land,-56,13,-82,-34,대륙 전체
+south_china,land,20,27,104,120,
+sri_lanka,land,7.59,7.61,80.72,80.74,스리랑카 칸 r616
+sweden,land,64.55,64.57,16.03,16.05,스웨덴 칸 r047
+sweden,land,59.01,59.03,14.80,14.82,스웨덴 칸 r084
+syr_darya,land,42,45,64,71,시르다리야 중류(강거)
+syria,land,33,37,35.5,40,시리아(다마스쿠스)
+tahiti,land,-17.63,-17.61,-149.47,-149.45,타히티 칸 r623
+tamil_south,land,8,13.5,76,80.5,
+tarim_basin,land,36,43,75,91,
+tibetan_plateau,land,28,36,78,103,
+tlemcen,land,32.5,36,-3,1,알제리 서부(틀렘센)
+tonga,land,-21.15,-21.13,-175.22,-175.20,통가 칸 r622
+transoxiana,land,37,43,59,72,
+uganda,land,0.56,0.58,31.41,31.43,우간다 칸 r439
+volga_steppe,land,45,52,43,50,볼가 하류 초원(노가이)
+world,world,,,,,세계 전체(빈 목록)
+yangtze,land,28,33,105,122,
+yellow_river,land,34,41,105,119,
+yemen_east,land,14,17.5,47.5,52,예멘 동부(하드라마우트)
+yucatan,land,17.5,21.7,-92,-86.5,
+zimbabwe_plateau,land,-22.5,-15.5,25,33.5,

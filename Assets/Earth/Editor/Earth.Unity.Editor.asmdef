@@ -1,0 +1,18 @@
+{
+    "name": "Earth.Unity.Editor",
+    "rootNamespace": "Earth.EditorTools",
+    "references": [
+        "Earth.Unity",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Earth.Contracts.dll",
+        "Earth.Core.dll",
+        "Earth.Geo.dll"
+    ]
+}

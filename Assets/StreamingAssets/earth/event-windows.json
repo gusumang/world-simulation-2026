@@ -1,0 +1,1865 @@
+{
+  "events": [
+    {
+      "id": "kadesh",
+      "summaryKo": "이집트 신왕국과 히타이트가 레반트(시리아 일대)의 지배권을 두고 카데시에서 맞붙는다.",
+      "outcomeKo": "어느 쪽도 결정적으로 이기지 못했고, 훗날 최초의 평화 조약으로 이어진다.",
+      "flipKo": "한쪽이 결정적으로 이겨 레반트를 차지한다.",
+      "personIds": [
+        "ramesses_ii",
+        "muwatalli_ii",
+        "hattusili_iii"
+      ],
+      "civIds": [
+        "egypt",
+        "hittite"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "bronze_age_collapse",
+      "summaryKo": "동지중해의 궁전 중심 국가들이 짧은 기간에 잇달아 무너지고 도시들이 파괴된다.",
+      "outcomeKo": "미케네와 히타이트 등 궁전 국가가 무너지고 작은 도시국가와 부족의 시대가 온다.",
+      "flipKo": "궁전 국가들이 위기를 버티고 청동기 체제가 이어진다.",
+      "personIds": [
+        "ramesses_iii",
+        "suppiluliuma_ii"
+      ],
+      "civIds": [
+        "mycenae",
+        "hittite",
+        "egypt"
+      ],
+      "status": "검증 필요: 원인은 기근·지진·바다 민족 침입 등 학설이 갈린다"
+    },
+    {
+      "id": "zhou_conquest",
+      "summaryKo": "주가 상(은)을 쳐서 무너뜨리고 황허 유역의 새 지배자가 된다.",
+      "outcomeKo": "상이 무너지고 주 왕조가 서며 ‘천명’ 사상이 자리 잡는다.",
+      "flipKo": "상이 버텨 주의 도전을 막아낸다.",
+      "personIds": [
+        "king_wu_zhou",
+        "di_xin"
+      ],
+      "civIds": [
+        "zhou",
+        "shang"
+      ],
+      "status": "검증 필요: 정벌 연도는 학설에 따라 수십 년 차이가 난다"
+    },
+    {
+      "id": "trajan_parthian_war",
+      "summaryKo": "로마 황제 트라야누스가 파르티아를 쳐서 메소포타미아까지 진군한다.",
+      "outcomeKo": "로마가 한때 메소포타미아를 얻지만 반란과 황제의 죽음 뒤 곧 물러난다.",
+      "flipKo": "로마가 메소포타미아를 오래 차지한다.",
+      "personIds": [
+        "trajan"
+      ],
+      "civIds": [
+        "rome",
+        "parthia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "yellow_turban",
+      "summaryKo": "태평도를 따르는 농민들이 후한 전역에서 황건을 두르고 봉기한다.",
+      "outcomeKo": "반란은 진압되지만 이를 진압한 지방 군벌들이 힘을 키워 한이 약해진다.",
+      "flipKo": "봉기가 일찍 꺼지거나 한 조정이 군벌 의존에서 벗어난다.",
+      "personIds": [
+        "zhang_jiao",
+        "huangfu_song",
+        "cao_cao"
+      ],
+      "civIds": [
+        "han"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "adrianople",
+      "summaryKo": "고트족이 아드리아노폴리스에서 로마 동방 황제 발렌스의 군대를 무찌르고 황제가 전사한다.",
+      "outcomeKo": "로마가 크게 패하고, 이후 고트족을 제국 안에 정착시키는 길로 간다.",
+      "flipKo": "로마가 이겨 고트족을 국경 밖에 묶어 둔다.",
+      "personIds": [
+        "fritigern",
+        "valens"
+      ],
+      "civIds": [
+        "rome"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "sack_of_rome",
+      "summaryKo": "알라리크가 이끄는 서고트족이 로마 시를 사흘간 약탈한다.",
+      "outcomeKo": "약탈당한 로마의 권위가 크게 흔들리지만 서로마 제국은 이어진다.",
+      "flipKo": "서고트와 협상이 타결되어 약탈이 없다.",
+      "personIds": [
+        "alaric_i",
+        "honorius"
+      ],
+      "civIds": [
+        "rome"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "vandal_africa",
+      "summaryKo": "반달족이 카르타고를 차지해 곡창 지대인 북아프리카를 얻는다.",
+      "outcomeKo": "반달 왕국이 서고, 서로마는 핵심 세수원을 잃는다.",
+      "flipKo": "로마가 북아프리카를 지켜낸다.",
+      "personIds": [
+        "gaiseric",
+        "aetius"
+      ],
+      "civIds": [
+        "vandal",
+        "rome"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "attila_gaul",
+      "summaryKo": "훈족 아틸라가 갈리아로 쳐들어와 카탈라우눔 평원에서 로마·서고트 연합군과 싸운다.",
+      "outcomeKo": "승패가 뚜렷하지 않은 채 훈족이 갈리아에서 물러난다.",
+      "flipKo": "훈족이 이겨 갈리아가 크게 약탈당한다.",
+      "personIds": [
+        "attila",
+        "aetius",
+        "theodoric_i"
+      ],
+      "civIds": [
+        "huns",
+        "rome"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "justinian_reconquest",
+      "summaryKo": "동로마 황제 유스티니아누스가 장군을 보내 반달 왕국과 이탈리아를 되찾으려 한다.",
+      "outcomeKo": "북아프리카와 이탈리아 대부분을 되찾지만 재정과 군대가 크게 소모된다.",
+      "flipKo": "재정복이 실패하거나 더 멀리까지 성공한다.",
+      "personIds": [
+        "justinian_i"
+      ],
+      "civIds": [
+        "byzantium",
+        "vandal",
+        "ostrogoth"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "byzantine_sassanid_war",
+      "summaryKo": "동로마와 사산 페르시아가 마지막 대전쟁을 벌여 서아시아 전역이 싸움터가 된다.",
+      "outcomeKo": "동로마의 헤라클리우스가 이기지만 두 제국 모두 기진맥진한다.",
+      "flipKo": "한쪽이 압도적으로 이기거나 두 제국이 덜 지친다.",
+      "personIds": [
+        "heraclius",
+        "khosrow_ii"
+      ],
+      "civIds": [
+        "byzantium",
+        "sassanid"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "goguryeo_sui_war",
+      "summaryKo": "수 양제가 대군을 이끌고 고구려를 침공한다.",
+      "outcomeKo": "고구려가 살수 등에서 막아내고, 무리한 원정으로 수가 약해진다.",
+      "flipKo": "수가 고구려를 굴복시킨다.",
+      "personIds": [
+        "eulji_mundeok"
+      ],
+      "civIds": [
+        "goguryeo",
+        "sui"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "eastern_turk_fall",
+      "summaryKo": "당이 동돌궐 칸을 사로잡아 동돌궐을 무너뜨린다.",
+      "outcomeKo": "당이 북방의 큰 위협을 없애고 초원 세계의 강자가 된다.",
+      "flipKo": "동돌궐이 버텨 당의 북방 압박이 이어진다.",
+      "personIds": [
+        "li_shimin"
+      ],
+      "civIds": [
+        "tang",
+        "turk"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "yarmouk",
+      "summaryKo": "이슬람 칼리프 군대가 야르무크 강가에서 동로마군을 크게 무찌른다.",
+      "outcomeKo": "동로마가 시리아를 잃고 이슬람 세력이 서아시아로 뻗는다.",
+      "flipKo": "동로마가 이겨 시리아를 지킨다.",
+      "personIds": [
+        "umar"
+      ],
+      "civIds": [
+        "rashidun",
+        "byzantium"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "goguryeo_tang_war",
+      "summaryKo": "당 태종이 직접 대군을 이끌고 고구려를 쳐서 안시성 등에서 맞붙는다.",
+      "outcomeKo": "고구려가 안시성에서 버텨 당군이 물러난다.",
+      "flipKo": "당이 요동을 차지하고 고구려가 크게 약해진다.",
+      "personIds": [
+        "li_shimin",
+        "yeon_gaesomun"
+      ],
+      "civIds": [
+        "goguryeo",
+        "tang"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "baekje_fall",
+      "summaryKo": "신라와 당의 연합군이 사비성을 공격해 백제 의자왕이 항복한다.",
+      "outcomeKo": "백제가 멸망하고 당이 옛 백제 땅에 도독부를 둔다.",
+      "flipKo": "백제가 버텨 삼국 구도가 이어진다.",
+      "personIds": [
+        "muyeol",
+        "kim_yushin",
+        "uija"
+      ],
+      "civIds": [
+        "baekje",
+        "silla",
+        "tang"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "baekchon_river",
+      "summaryKo": "백제 부흥군과 왜의 군대가 백촌강(백강)에서 신라·당 수군과 싸운다.",
+      "outcomeKo": "신라·당이 크게 이겨 백제 부흥 운동이 끝난다.",
+      "flipKo": "부흥군이 이겨 백제 부흥이 이어진다.",
+      "personIds": [
+        "buyeo_pung",
+        "tenji",
+        "liu_rengui",
+        "munmu"
+      ],
+      "civIds": [
+        "baekje",
+        "tang",
+        "silla"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "goguryeo_fall",
+      "summaryKo": "연개소문 사후의 내분 속에 신라·당 연합군이 평양을 함락한다.",
+      "outcomeKo": "고구려가 멸망하고 당이 평양에 안동도호부를 둔다.",
+      "flipKo": "고구려가 내분을 수습해 버틴다.",
+      "personIds": [
+        "yeon_gaesomun"
+      ],
+      "civIds": [
+        "goguryeo",
+        "tang",
+        "silla"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "tang_tubo_war",
+      "summaryKo": "대비천에서 토번이 당군을 크게 무찌른다.",
+      "outcomeKo": "토번이 타림 분지 쪽 당의 거점을 20여 년 차지해 서역에서 힘을 키운다.",
+      "flipKo": "당이 이겨 서역 거점을 지킨다.",
+      "personIds": [
+        "gar_trinring",
+        "xue_rengui"
+      ],
+      "civIds": [
+        "tubo",
+        "tang"
+      ],
+      "status": "검증 필요: 세부 전황과 거점 상실 범위는 확인이 필요하다"
+    },
+    {
+      "id": "silla_unification",
+      "summaryKo": "신라가 한반도에서 당 세력을 몰아내는 전쟁을 벌인다.",
+      "outcomeKo": "신라가 대동강에서 원산만에 이르는 선 이남을 차지해 한반도 대부분을 통일한다.",
+      "flipKo": "당이 한반도에 남아 신라가 당의 속국이 된다.",
+      "personIds": [
+        "munmu"
+      ],
+      "civIds": [
+        "silla",
+        "tang"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "umayyad_iberia",
+      "summaryKo": "우마이야 칼리프국의 군대가 이베리아 반도로 건너가 서고트 왕국을 무찌른다.",
+      "outcomeKo": "서고트 왕국이 무너지고 이베리아의 대부분이 이슬람 세력 아래로 들어간다.",
+      "flipKo": "서고트가 막아내 이베리아가 기독교 세력 아래 남는다.",
+      "personIds": [
+        "tariq_ibn_ziyad",
+        "musa_ibn_nusayr",
+        "roderic"
+      ],
+      "civIds": [
+        "umayyad",
+        "visigoth"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "constantinople_siege",
+      "summaryKo": "우마이야 칼리프국이 동로마 수도 콘스탄티노폴리스를 1년 남짓 포위한다.",
+      "outcomeKo": "동로마가 포위를 견뎌내 이슬람 세력의 유럽 진출이 막힌다.",
+      "flipKo": "수도가 함락되어 동로마가 무너진다.",
+      "personIds": [
+        "leo_iii_isaurian",
+        "maslama"
+      ],
+      "civIds": [
+        "byzantium",
+        "umayyad"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "tours",
+      "summaryKo": "프랑크 왕국의 카롤루스 마르텔이 투르·푸아티에 부근에서 우마이야 군을 막는다.",
+      "outcomeKo": "우마이야 군이 물러나고 프랑크 왕국의 위신이 오른다.",
+      "flipKo": "우마이야 군이 이겨 갈리아로 더 뻗는다.",
+      "personIds": [
+        "charles_martel"
+      ],
+      "civIds": [
+        "frank",
+        "umayyad"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "talas",
+      "summaryKo": "아바스 칼리프국과 당이 탈라스 강가에서 충돌한다.",
+      "outcomeKo": "당이 패하고, 곧이어 안사의 난으로 중앙아시아에서 물러나면서 아바스의 영향이 커진다.",
+      "flipKo": "당이 이겨 중앙아시아 지배를 이어간다.",
+      "personIds": [
+        "gao_xianzhi",
+        "ziyad_ibn_salih"
+      ],
+      "civIds": [
+        "abbasid",
+        "tang"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "an_lushan",
+      "summaryKo": "절도사 안녹산이 반란을 일으켜 당의 수도권을 흔들고 현종이 피난한다.",
+      "outcomeKo": "반란은 진압되지만 지방 절도사의 힘이 커지고 당이 약해진다.",
+      "flipKo": "반란이 일찍 진압되어 당의 중앙 권력이 유지된다.",
+      "personIds": [
+        "li_longji"
+      ],
+      "civIds": [
+        "tang"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "dai_viet_independence",
+      "summaryKo": "베트남 북부가 천 년 넘는 중국 지배에서 벗어나 독립한다.",
+      "outcomeKo": "독립 왕국이 서서 훗날 대월로 이어지는 왕조들이 들어선다.",
+      "flipKo": "독립이 좌절되어 중국의 지배가 이어진다.",
+      "personIds": [
+        "ngo_quyen"
+      ],
+      "civIds": [
+        "dai_viet"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "liao_goryeo_war",
+      "summaryKo": "거란(요)이 고려를 처음 침입해 영토를 요구한다.",
+      "outcomeKo": "고려가 담판으로 거란과 화친해, 송과 관계를 끊고 거란을 섬기는 대신 압록강 동쪽 땅(강동 6주)을 확보한다.",
+      "flipKo": "고려가 크게 패해 영토를 내준다.",
+      "personIds": [
+        "seo_hui",
+        "seongjong_goryeo",
+        "xiao_sunning"
+      ],
+      "civIds": [
+        "liao",
+        "goryeo"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "norman_conquest",
+      "summaryKo": "노르망디 공 윌리엄이 잉글랜드로 건너가 헤이스팅스에서 해럴드 왕을 무찌른다.",
+      "outcomeKo": "윌리엄이 잉글랜드 왕이 되고 노르만 지배층이 들어선다.",
+      "flipKo": "해럴드가 이겨 앵글로색슨 왕조가 이어진다.",
+      "personIds": [
+        "william_i",
+        "harold_ii",
+        "harald_hardrada"
+      ],
+      "civIds": [
+        "normans",
+        "england"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "manzikert",
+      "summaryKo": "셀주크 튀르크가 만지케르트에서 동로마 황제의 군대를 무찌르고 황제를 사로잡는다.",
+      "outcomeKo": "동로마가 아나톨리아의 큰 부분을 잃고 튀르크 세력이 들어온다.",
+      "flipKo": "동로마가 이겨 아나톨리아를 지킨다.",
+      "personIds": [
+        "alp_arslan"
+      ],
+      "civIds": [
+        "seljuk",
+        "byzantium"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "first_crusade",
+      "summaryKo": "교황의 호소로 서유럽 기사들이 성지를 향해 떠나 예루살렘을 차지한다.",
+      "outcomeKo": "십자군이 예루살렘을 점령하고 레반트에 십자군 국가들을 세운다.",
+      "flipKo": "십자군이 실패하거나 흩어져 성지 원정이 없다.",
+      "personIds": [
+        "alexios_i"
+      ],
+      "civIds": [
+        "fatimid",
+        "seljuk"
+      ],
+      "status": "검증 필요: 십자군 국가는 레일에 나라 ID가 없어 칩으로 연결하지 못한다"
+    },
+    {
+      "id": "jingkang",
+      "summaryKo": "금이 송의 수도 개봉을 함락하고 물러난 휘종과 황제 흠종을 사로잡는다.",
+      "outcomeKo": "송이 북쪽을 잃고 남쪽에서 다시 일어서 남송이 된다.",
+      "flipKo": "송이 개봉을 지켜 북송이 이어진다.",
+      "personIds": [
+        "huizong",
+        "qinzong",
+        "song_gaozong"
+      ],
+      "civIds": [
+        "song",
+        "jin"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "hattin",
+      "summaryKo": "살라딘이 히틴에서 십자군을 크게 무찌르고 예루살렘을 되찾는다.",
+      "outcomeKo": "십자군 국가들이 크게 줄고 아이유브 왕조의 위신이 오른다.",
+      "flipKo": "십자군이 이겨 예루살렘을 지킨다.",
+      "personIds": [
+        "saladin"
+      ],
+      "civIds": [
+        "ayyubid"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "fourth_crusade",
+      "summaryKo": "십자군이 베네치아의 주도로 방향을 바꿔 콘스탄티노폴리스를 약탈한다.",
+      "outcomeKo": "동로마의 수도가 약탈당하고 라틴 제국이 세워진다.",
+      "flipKo": "십자군이 원래 목적지로 가서 동로마가 보존된다.",
+      "personIds": [
+        "enrico_dandolo"
+      ],
+      "civIds": [
+        "venice"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "las_navas",
+      "summaryKo": "카스티야·아라곤·나바라 연합군이 이베리아에서 알모하드 군대를 무찌른다.",
+      "outcomeKo": "이슬람 세력이 밀려나 기독교 왕국들의 남진이 빨라진다.",
+      "flipKo": "알모하드가 이겨 기독교 왕국들의 남진이 늦어진다.",
+      "personIds": [
+        "alfonso_viii",
+        "pedro_ii_aragon",
+        "sancho_vii",
+        "al_nasir_almohad"
+      ],
+      "civIds": [
+        "castile_leon",
+        "navarre"
+      ],
+      "status": "검증 필요: 알모하드는 레일에 나라 ID가 없다"
+    },
+    {
+      "id": "mongol_khwarazm",
+      "summaryKo": "칭기즈 칸이 호라즘 제국을 침공해 중앙아시아 도시들을 차례로 무너뜨린다.",
+      "outcomeKo": "호라즘이 멸망하고 몽골이 중앙아시아와 이란 방면으로 뻗는다.",
+      "flipKo": "호라즘이 외교로 충돌을 피하거나 몽골을 막는다.",
+      "personIds": [
+        "genghis_khan"
+      ],
+      "civIds": [
+        "mongol",
+        "khwarezm"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "mongol_goryeo_war",
+      "summaryKo": "몽골이 고려를 처음 침입하고 이후 수십 년간 되풀이한다.",
+      "outcomeKo": "고려가 강화도로 도읍을 옮겨 버티다 결국 몽골에 복속하는 화친을 맺는다.",
+      "flipKo": "고려가 몽골을 막아내거나 일찍 굴복한다.",
+      "personIds": [
+        "goryeo_gojong",
+        "choe_u",
+        "ogedei"
+      ],
+      "civIds": [
+        "mongol",
+        "goryeo"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "mongol_rus",
+      "summaryKo": "바투의 몽골군이 루스 공국들을 차례로 무너뜨린다.",
+      "outcomeKo": "루스 땅이 몽골(킵차크 한국)의 지배 아래 들어간다.",
+      "flipKo": "루스 공국들이 연합해 몽골을 막아낸다.",
+      "personIds": [
+        "batu",
+        "subutai"
+      ],
+      "civIds": [
+        "mongol",
+        "rus"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "mongol_poland_hungary",
+      "summaryKo": "몽골군이 폴란드와 헝가리를 침공해 레그니차 등에서 연합군을 무찌른다.",
+      "outcomeKo": "몽골군이 중부 유럽에서 물러난다.",
+      "flipKo": "몽골이 물러나지 않고 서유럽 깊숙이 들어간다.",
+      "personIds": [
+        "batu",
+        "subutai",
+        "ogedei"
+      ],
+      "civIds": [
+        "mongol",
+        "hungary"
+      ],
+      "status": "검증 필요: 철수 이유(대칸의 죽음 등)는 학설이 갈린다"
+    },
+    {
+      "id": "baghdad_fall",
+      "summaryKo": "훌라구의 몽골군이 바그다드를 함락하고 아바스 칼리프를 처형한다.",
+      "outcomeKo": "아바스 칼리프국이 사실상 끝나고 이슬람 세계의 중심이 흔들린다.",
+      "flipKo": "바그다드가 버티거나 항복 협상이 성립한다.",
+      "personIds": [
+        "hulagu",
+        "al_mustasim"
+      ],
+      "civIds": [
+        "ilkhanate",
+        "abbasid",
+        "mongol"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "ayn_jalut",
+      "summaryKo": "맘루크 군이 아인 잘루트에서 몽골군을 처음으로 크게 무찌른다.",
+      "outcomeKo": "몽골의 서진이 멈추고 이집트가 지켜진다.",
+      "flipKo": "몽골이 이겨 이집트까지 진출한다.",
+      "personIds": [
+        "qutuz",
+        "baibars"
+      ],
+      "civIds": [
+        "mamluk",
+        "ilkhanate"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "mongol_japan",
+      "summaryKo": "몽골(원)이 고려와 함께 두 차례 일본 원정에 나선다.",
+      "outcomeKo": "폭풍과 일본 쪽의 저항으로 원정이 실패한다.",
+      "flipKo": "원정이 성공해 일본이 원의 지배나 영향 아래 들어간다.",
+      "personIds": [
+        "kublai",
+        "hojo_tokimune"
+      ],
+      "civIds": [
+        "yuan",
+        "kamakura",
+        "goryeo"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "mongol_song",
+      "summaryKo": "원이 남송의 마지막 저항을 꺾고 중국 전체를 통일한다.",
+      "outcomeKo": "남송이 멸망하고 원이 중국을 지배한다.",
+      "flipKo": "남송이 버텨 중국이 갈라진 채 남는다.",
+      "personIds": [
+        "kublai",
+        "wen_tianxiang"
+      ],
+      "civIds": [
+        "yuan",
+        "song"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "hundred_years_war",
+      "summaryKo": "잉글랜드와 프랑스가 왕위와 영토를 두고 백 년이 넘게 싸운다.",
+      "outcomeKo": "프랑스가 이겨 잉글랜드는 대륙 영토를 거의 잃는다.",
+      "flipKo": "잉글랜드가 이겨 두 나라가 한 왕관 아래 합쳐진다.",
+      "personIds": [
+        "edward_iii",
+        "henry_v",
+        "joan_of_arc"
+      ],
+      "civIds": [
+        "england",
+        "france"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "timur_rise",
+      "summaryKo": "티무르가 중앙아시아에서 일어나 페르시아·인도·아나톨리아로 정복 전쟁을 벌인다.",
+      "outcomeKo": "큰 제국이 짧게 서지만 티무르 사후 나뉘어 약해진다.",
+      "flipKo": "티무르가 일찍 힘을 잃거나 제국이 오래 이어진다.",
+      "personIds": [
+        "timur"
+      ],
+      "civIds": [
+        "timur"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "kulikovo",
+      "summaryKo": "모스크바 중심의 루스 연합군이 쿨리코보 들판에서 몽골 계열의 군대를 무찌른다.",
+      "outcomeKo": "모스크바의 위신이 오르지만 몽골의 지배는 이어진다.",
+      "flipKo": "몽골이 이겨 모스크바가 크게 꺾인다.",
+      "personIds": [
+        "dmitry_donskoy",
+        "mamai"
+      ],
+      "civIds": [
+        "muscovy",
+        "kipchak"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "kosovo",
+      "summaryKo": "오스만과 세르비아 중심 연합군이 코소보 들판에서 맞붙고 양쪽 지도자가 전사한다.",
+      "outcomeKo": "오스만이 발칸으로 뻗어 나가고 세르비아가 속국으로 들어간다.",
+      "flipKo": "세르비아 연합이 이겨 오스만의 발칸 진출이 늦어진다.",
+      "personIds": [
+        "murad_i",
+        "lazar",
+        "bayezid_i"
+      ],
+      "civIds": [
+        "ottoman",
+        "serbia"
+      ],
+      "status": "검증 필요: 전투의 승패 평가가 사료마다 다르다"
+    },
+    {
+      "id": "ankara",
+      "summaryKo": "티무르가 앙카라에서 오스만의 바예지드 1세를 무찌르고 사로잡는다.",
+      "outcomeKo": "오스만이 한동안 분열 위기에 빠진다.",
+      "flipKo": "바예지드가 이겨 오스만이 유럽과 아시아에서 힘을 이어간다.",
+      "personIds": [
+        "timur",
+        "bayezid_i"
+      ],
+      "civIds": [
+        "timur",
+        "ottoman"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "zheng_he",
+      "summaryKo": "명 영락제가 정화에게 대함대를 맡겨 인도양으로 보낸다.",
+      "outcomeKo": "여러 차례 원정으로 명의 영향력이 인도양까지 닿지만 원정이 중단된다.",
+      "flipKo": "원정이 이어져 명이 해양 세력이 된다.",
+      "personIds": [
+        "yongle"
+      ],
+      "civIds": [
+        "ming",
+        "malacca"
+      ],
+      "status": "검증 필요: 원정 횟수와 함대 규모는 확인이 필요하다"
+    },
+    {
+      "id": "grunwald",
+      "summaryKo": "폴란드-리투아니아 연합군이 그룬발트에서 튜턴 기사단을 무찌른다.",
+      "outcomeKo": "기사단이 약해지고 폴란드-리투아니아가 동유럽의 강자가 된다.",
+      "flipKo": "기사단이 이겨 폴란드-리투아니아가 꺾인다.",
+      "personIds": [
+        "jagiello",
+        "vytautas"
+      ],
+      "civIds": [
+        "poland_lithuania"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "constantinople_fall",
+      "summaryKo": "메흐메트 2세의 오스만군이 콘스탄티노폴리스를 함락한다.",
+      "outcomeKo": "동로마 제국이 멸망하고 오스만이 이스탄불을 수도로 삼는다.",
+      "flipKo": "도시가 버텨 동로마가 이어진다.",
+      "personIds": [
+        "mehmed_ii",
+        "constantine_xi"
+      ],
+      "civIds": [
+        "ottoman"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "columbus",
+      "summaryKo": "콜럼버스가 스페인 왕실의 후원으로 서쪽으로 항해해 카리브 해의 섬에 닿는다.",
+      "outcomeKo": "유럽과 아메리카가 이어지고 스페인의 대서양 진출이 시작된다.",
+      "flipKo": "항해가 실패하거나 다른 나라가 먼저 닿는다.",
+      "personIds": [
+        "columbus",
+        "isabella_i",
+        "ferdinand_ii"
+      ],
+      "civIds": [
+        "spain"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "da_gama",
+      "summaryKo": "포르투갈의 바스쿠 다 가마가 아프리카를 돌아 인도 서해안에 닿는다.",
+      "outcomeKo": "포르투갈이 인도양 해상 무역에 뛰어들어 유럽과 아시아를 잇는 새 항로를 연다.",
+      "flipKo": "항로 개척이 늦어져 베네치아·이슬람 상인의 향신료 무역이 이어진다.",
+      "personIds": [
+        "vasco_da_gama",
+        "manuel_i"
+      ],
+      "civIds": [
+        "portugal"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "chaldiran",
+      "summaryKo": "오스만과 사파비가 찰디란에서 맞붙는다.",
+      "outcomeKo": "오스만이 화기로 이겨 동아나톨리아를 차지하고 사파비는 서쪽으로 못 뻗는다.",
+      "flipKo": "사파비가 이겨 서아시아 판도가 달라진다.",
+      "personIds": [
+        "selim_i",
+        "ismail_i"
+      ],
+      "civIds": [
+        "ottoman",
+        "safavid"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "ottoman_conquers_mamluks",
+      "summaryKo": "오스만이 맘루크 술탄국을 쳐서 시리아와 이집트를 차지한다.",
+      "outcomeKo": "맘루크가 멸망하고 오스만이 이슬람 세계의 중심 지역을 얻는다.",
+      "flipKo": "맘루크가 버텨 이집트·시리아가 독립을 유지한다.",
+      "personIds": [
+        "selim_i",
+        "qansuh_al_ghawri",
+        "tumanbay_ii"
+      ],
+      "civIds": [
+        "ottoman",
+        "mamluk"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "conquest_aztec",
+      "summaryKo": "코르테스의 스페인 군과 원주민 동맹군이 아즈텍 수도 테노치티틀란을 함락한다.",
+      "outcomeKo": "아즈텍 제국이 무너지고 스페인의 식민 통치가 시작된다.",
+      "flipKo": "아즈텍이 버텨 스페인의 진출이 늦어진다.",
+      "personIds": [
+        "cortes",
+        "moctezuma_ii",
+        "cuauhtemoc"
+      ],
+      "civIds": [
+        "spain",
+        "aztec"
+      ],
+      "status": "검증 필요: 천연두 등 질병과 원주민 동맹군의 비중은 확인이 필요하다"
+    },
+    {
+      "id": "mohacs",
+      "summaryKo": "오스만의 쉴레이만 1세가 모하치에서 헝가리군을 무찌르고 헝가리 왕이 달아나다 죽는다.",
+      "outcomeKo": "헝가리 왕국이 무너져 중부 유럽이 오스만과 합스부르크 사이에서 갈린다.",
+      "flipKo": "헝가리가 이겨 오스만의 유럽 진출이 막힌다.",
+      "personIds": [
+        "suleiman_i",
+        "louis_ii_hungary"
+      ],
+      "civIds": [
+        "ottoman",
+        "hungary"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "mughal_founding",
+      "summaryKo": "바부르가 파니파트에서 델리 술탄국 군대를 무찌르고 북인도를 차지한다.",
+      "outcomeKo": "무굴 제국이 세워지고 델리 술탄 왕조가 끝난다.",
+      "flipKo": "로디 왕조가 이겨 무굴 제국이 서지 못한다.",
+      "personIds": [
+        "babur",
+        "ibrahim_lodi"
+      ],
+      "civIds": [
+        "mughal",
+        "delhi"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "conquest_inca",
+      "summaryKo": "피사로의 스페인 군이 카하마르카에서 잉카 황제를 사로잡고 이어 쿠스코를 차지한다.",
+      "outcomeKo": "잉카 제국이 무너지고 안데스가 스페인 식민지가 된다.",
+      "flipKo": "잉카가 버텨 스페인의 진출이 막힌다.",
+      "personIds": [
+        "pizarro",
+        "atahualpa"
+      ],
+      "civIds": [
+        "spain",
+        "inca"
+      ],
+      "status": "검증 필요: 잉카 내전의 영향 등 세부는 확인이 필요하다"
+    },
+    {
+      "id": "lepanto",
+      "summaryKo": "스페인·베네치아·교황청의 신성 동맹 함대가 레판토 앞바다에서 오스만 함대를 무찌른다.",
+      "outcomeKo": "오스만 해군이 큰 타격을 입지만 오스만은 곧 함대를 다시 만든다.",
+      "flipKo": "오스만이 이겨 지중해 제해권을 굳힌다.",
+      "personIds": [
+        "don_juan_austria",
+        "philip_ii_spain"
+      ],
+      "civIds": [
+        "spain",
+        "venice",
+        "ottoman",
+        "papal_states"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "dutch_revolt",
+      "summaryKo": "네덜란드 북부 지방들이 스페인 왕 펠리페 2세에 대한 충성을 거부하고 독립 전쟁을 벌인다.",
+      "outcomeKo": "네덜란드 공화국이 사실상 독립해 대서양·아시아 무역의 강자가 된다.",
+      "flipKo": "반란이 진압되어 네덜란드가 스페인 지배 아래 남는다.",
+      "personIds": [
+        "william_silent",
+        "philip_ii_spain"
+      ],
+      "civIds": [
+        "netherlands",
+        "spain"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "armada",
+      "summaryKo": "스페인이 잉글랜드를 치려고 무적함대를 보내지만 영국 해협에서 크게 패한다.",
+      "outcomeKo": "스페인 함대가 큰 손실을 입고 잉글랜드는 침공을 막아낸다.",
+      "flipKo": "스페인이 이겨 잉글랜드 침공이 성사된다.",
+      "personIds": [
+        "elizabeth_i",
+        "philip_ii_spain"
+      ],
+      "civIds": [
+        "england",
+        "spain"
+      ],
+      "status": "검증 필요: 폭풍의 영향과 실제 손실 규모는 확인이 필요하다"
+    },
+    {
+      "id": "imjin_war",
+      "summaryKo": "도요토미 히데요시의 일본군이 조선을 침공하고 조선·명이 맞선다.",
+      "outcomeKo": "조선과 명이 일본군을 몰아내지만 조선이 큰 피해를 입고 일본은 정권이 바뀐다.",
+      "flipKo": "일본이 조선을 차지하거나 명이 일본을 압박하지 못한다.",
+      "personIds": [
+        "toyotomi",
+        "yi_sunsin",
+        "seonjo"
+      ],
+      "civIds": [
+        "joseon",
+        "ming"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "thirty_years_war",
+      "summaryKo": "보헤미아 반란에서 시작된 종교·권력 전쟁이 유럽 전체로 번진다.",
+      "outcomeKo": "신성 로마 제국에서 황제의 힘이 약해지고 제후들의 자치가 커지며, 스웨덴과 프랑스가 힘을 키운다.",
+      "flipKo": "황제가 이겨 합스부르크 중심의 통일이 강해진다.",
+      "personIds": [
+        "gustavus_adolphus",
+        "ferdinand_ii_hre",
+        "wallenstein",
+        "richelieu"
+      ],
+      "civIds": [
+        "habsburg_austria",
+        "sweden",
+        "france"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "qing_conquest",
+      "summaryKo": "이자성의 반란군이 베이징을 함락하고 명이 무너지자 청이 중원으로 들어온다.",
+      "outcomeKo": "청이 베이징에 들어가 중국을 지배하는 새 왕조가 된다.",
+      "flipKo": "명이 반란을 이겨 왕조가 이어진다.",
+      "personIds": [
+        "chongzhen",
+        "li_zicheng",
+        "wu_sangui",
+        "shunzhi"
+      ],
+      "civIds": [
+        "ming",
+        "qing"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "vienna_1683",
+      "summaryKo": "오스만 대군이 빈을 포위하고 폴란드 등 구원군이 와서 맞선다.",
+      "outcomeKo": "오스만이 크게 패해 중부 유럽에서 물러나기 시작한다.",
+      "flipKo": "빈이 함락되어 오스만이 중부 유럽에서 계속 뻗는다.",
+      "personIds": [
+        "jan_iii_sobieski",
+        "leopold_i"
+      ],
+      "civIds": [
+        "ottoman",
+        "habsburg_austria",
+        "poland_lithuania"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "great_northern_war",
+      "summaryKo": "러시아의 표트르 1세가 폴타바에서 스웨덴의 카를 12세를 무찌른다.",
+      "outcomeKo": "스웨덴이 북유럽 강국의 자리를 잃고 러시아가 발트 해로 나온다.",
+      "flipKo": "스웨덴이 이겨 북유럽 패권이 유지된다.",
+      "personIds": [
+        "peter_i",
+        "charles_xii"
+      ],
+      "civIds": [
+        "russia",
+        "sweden"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "seven_years_war",
+      "summaryKo": "프로이센·영국 편과 오스트리아·프랑스·러시아 편이 유럽과 식민지에서 싸운다.",
+      "outcomeKo": "영국이 북아메리카와 인도에서 프랑스를 크게 밀어낸다.",
+      "flipKo": "프랑스가 식민지를 지켜 영국의 우위가 약해진다.",
+      "personIds": [
+        "frederick_ii_prussia",
+        "maria_theresa"
+      ],
+      "civIds": [
+        "england",
+        "france",
+        "prussia",
+        "habsburg_austria",
+        "russia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "plassey",
+      "summaryKo": "영국 동인도회사가 플라시에서 벵골 태수의 군대를 무찌른다.",
+      "outcomeKo": "동인도회사가 벵골을 장악하고 인도 지배의 발판을 마련한다.",
+      "flipKo": "벵골 태수가 이겨 회사 세력이 꺾인다.",
+      "personIds": [
+        "robert_clive",
+        "siraj_ud_daulah"
+      ],
+      "civIds": [
+        "england",
+        "mughal"
+      ],
+      "status": "검증 필요: 배신 등 전투의 세부 경위는 확인이 필요하다"
+    },
+    {
+      "id": "american_revolution",
+      "summaryKo": "북아메리카 13개 식민지가 영국에 맞서 독립을 선언하고 싸운다.",
+      "outcomeKo": "미국이 독립을 얻고 공화국을 세운다.",
+      "flipKo": "영국이 반란을 진압해 식민지가 영국 아래 남는다.",
+      "personIds": [
+        "washington",
+        "jefferson",
+        "george_iii",
+        "franklin"
+      ],
+      "civIds": [
+        "usa",
+        "england"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "french_revolution",
+      "summaryKo": "프랑스에서 신분제와 왕정에 맞선 혁명이 일어난다.",
+      "outcomeKo": "왕정이 무너지고 공화정이 서며 혁명 정신이 유럽에 번진다.",
+      "flipKo": "개혁이 타협으로 끝나 왕정이 이어진다.",
+      "personIds": [
+        "louis_xvi",
+        "robespierre",
+        "danton",
+        "marie_antoinette"
+      ],
+      "civIds": [
+        "france"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "haitian_revolution",
+      "summaryKo": "프랑스 식민지 생도맹그에서 노예들이 봉기한다.",
+      "outcomeKo": "노예 반란이 성공해 아이티가 세계 최초의 흑인 공화국으로 독립한다.",
+      "flipKo": "봉기가 진압되어 노예제 식민지가 이어진다.",
+      "personIds": [
+        "toussaint"
+      ],
+      "civIds": [
+        "haiti",
+        "france"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "napoleonic_wars",
+      "summaryKo": "나폴레옹의 프랑스가 유럽 여러 나라와 전쟁을 벌여 대륙을 휩쓴다.",
+      "outcomeKo": "프랑스가 결국 패하고 빈 회의가 유럽 질서를 다시 짠다.",
+      "flipKo": "나폴레옹이 이겨 프랑스 중심 유럽이 이어진다.",
+      "personIds": [
+        "napoleon",
+        "wellington",
+        "nelson",
+        "alexander_i_ru"
+      ],
+      "civIds": [
+        "france",
+        "england",
+        "russia",
+        "prussia",
+        "habsburg_austria"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "latin_american_independence",
+      "summaryKo": "스페인령 아메리카 곳곳에서 독립 전쟁이 일어난다.",
+      "outcomeKo": "대부분의 식민지가 독립해 여러 신생 국가가 생긴다.",
+      "flipKo": "독립 운동이 진압되어 스페인 식민 지배가 이어진다.",
+      "personIds": [
+        "simon_bolivar",
+        "san_martin",
+        "hidalgo"
+      ],
+      "civIds": [
+        "spain",
+        "mexico",
+        "argentina",
+        "gran_colombia",
+        "peru",
+        "chile"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "greek_independence",
+      "summaryKo": "그리스인들이 오스만 지배에 맞서 독립 전쟁을 일으킨다.",
+      "outcomeKo": "강대국의 개입으로 그리스가 독립을 인정받는다.",
+      "flipKo": "봉기가 진압되어 그리스가 오스만 아래 남는다.",
+      "personIds": [
+        "kolokotronis",
+        "kapodistrias",
+        "mahmud_ii"
+      ],
+      "civIds": [
+        "greece",
+        "ottoman",
+        "england",
+        "france",
+        "russia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "opium_war",
+      "summaryKo": "청이 아편 문제로 영국과 충돌해 전쟁이 벌어진다.",
+      "outcomeKo": "청이 패해 난징 조약으로 홍콩을 내주고 항구를 연다.",
+      "flipKo": "청이 이겨 개항 압력을 버텨낸다.",
+      "personIds": [
+        "lin_zexu"
+      ],
+      "civIds": [
+        "qing",
+        "england"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "taiping",
+      "summaryKo": "홍수전이 태평천국을 세우고 난징을 수도로 삼아 청과 싸운다.",
+      "outcomeKo": "청이 진압하지만 지방 군대의 힘이 커지고 큰 인명 피해가 난다.",
+      "flipKo": "태평천국이 이겨 청 왕조가 무너진다.",
+      "personIds": [
+        "hong_xiuquan",
+        "zeng_guofan"
+      ],
+      "civIds": [
+        "taiping",
+        "qing"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "perry_expedition",
+      "summaryKo": "미국 페리 제독의 함대가 일본에 와서 개항을 요구한다.",
+      "outcomeKo": "일본이 개항하고 막부가 흔들리기 시작한다.",
+      "flipKo": "막부가 요구를 물리쳐 쇄국이 이어진다.",
+      "personIds": [
+        "matthew_perry",
+        "abe_masahiro"
+      ],
+      "civIds": [
+        "usa",
+        "tokugawa",
+        "japan"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "crimean_war",
+      "summaryKo": "러시아가 오스만과 싸우고 영국·프랑스·사르데냐가 오스만 편에 선다.",
+      "outcomeKo": "러시아가 패해 흑해에서 제약을 받는다.",
+      "flipKo": "러시아가 이겨 흑해와 발칸에서 영향력을 키운다.",
+      "personIds": [
+        "nicholas_i_ru",
+        "nightingale"
+      ],
+      "civIds": [
+        "russia",
+        "ottoman",
+        "england",
+        "france",
+        "sardinia_piedmont"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "indian_rebellion",
+      "summaryKo": "동인도회사의 인도인 병사들이 봉기해 큰 반란으로 번진다.",
+      "outcomeKo": "반란이 진압되고 영국 왕실이 인도를 직접 통치하게 된다.",
+      "flipKo": "반란이 성공해 영국 세력이 인도에서 물러난다.",
+      "personIds": [
+        "bahadur_shah_ii",
+        "lakshmibai"
+      ],
+      "civIds": [
+        "british_india",
+        "mughal",
+        "england"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "american_civil_war",
+      "summaryKo": "미국 남부 주들이 연방에서 갈라져 나와 남북 전쟁이 벌어진다.",
+      "outcomeKo": "연방이 이기고 노예제가 폐지된다.",
+      "flipKo": "남부가 독립하거나 노예제가 이어진다.",
+      "personIds": [
+        "lincoln",
+        "grant",
+        "robert_e_lee"
+      ],
+      "civIds": [
+        "usa"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "meiji_restoration",
+      "summaryKo": "막부가 물러나고 천황 중심의 새 정부가 서서 근대화를 시작한다.",
+      "outcomeKo": "일본이 서구식 제도와 산업을 빠르게 도입한다.",
+      "flipKo": "막부가 개혁으로 버티거나 개혁이 늦어진다.",
+      "personIds": [
+        "emperor_meiji",
+        "saigo_takamori",
+        "okubo",
+        "sakamoto_ryoma"
+      ],
+      "civIds": [
+        "japan",
+        "tokugawa"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "german_unification",
+      "summaryKo": "프로이센이 비스마르크의 주도로 프랑스를 이기고 독일 제국을 세운다.",
+      "outcomeKo": "독일이 통일되어 유럽의 새 강국이 된다.",
+      "flipKo": "통일이 늦어지거나 오스트리아 중심으로 이뤄진다.",
+      "personIds": [
+        "bismarck",
+        "wilhelm_i"
+      ],
+      "civIds": [
+        "prussia",
+        "german_empire",
+        "france"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "sino_japanese_war",
+      "summaryKo": "조선 문제를 두고 일본과 청이 전쟁을 벌인다.",
+      "outcomeKo": "일본이 이기고 청이 타이완을 넘기며 조선에서 손을 뗀다.",
+      "flipKo": "청이 이겨 동아시아 질서가 유지된다.",
+      "personIds": [
+        "li_hongzhang",
+        "ito_hirobumi"
+      ],
+      "civIds": [
+        "japan",
+        "qing",
+        "joseon"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "adwa",
+      "summaryKo": "에티오피아의 메넬리크 2세가 아도와에서 침략한 이탈리아군을 무찌른다.",
+      "outcomeKo": "에티오피아가 아프리카 분할 속에서 독립을 지킨다.",
+      "flipKo": "이탈리아가 이겨 에티오피아가 식민지가 된다.",
+      "personIds": [
+        "menelik_ii"
+      ],
+      "civIds": [
+        "ethiopia",
+        "italy"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "boer_war",
+      "summaryKo": "영국이 남아프리카의 보어인 공화국들과 전쟁을 벌인다.",
+      "outcomeKo": "영국이 이겨 트란스발 등을 영국 지배 아래 둔다.",
+      "flipKo": "보어인이 이겨 독립을 지킨다.",
+      "personIds": [
+        "paul_kruger",
+        "louis_botha",
+        "kitchener"
+      ],
+      "civIds": [
+        "england",
+        "transvaal"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "russo_japanese_war",
+      "summaryKo": "러시아와 일본이 만주와 조선의 영향력을 두고 전쟁을 벌인다.",
+      "outcomeKo": "일본이 이기고 포츠머스 조약으로 러시아가 영향권을 내준다.",
+      "flipKo": "러시아가 이겨 동아시아에서 영향력을 지킨다.",
+      "personIds": [
+        "nicholas_ii",
+        "emperor_meiji"
+      ],
+      "civIds": [
+        "japan",
+        "russia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "korea_annexation",
+      "summaryKo": "일본이 대한제국을 병합하는 조약을 맺고 한반도를 식민지로 삼는다.",
+      "outcomeKo": "한국이 일본의 식민 지배 아래 들어가고 1945년까지 이어진다.",
+      "flipKo": "병합이 이뤄지지 않고 한국이 독립을 유지한다.",
+      "personIds": [
+        "sunjong",
+        "lee_wanyong",
+        "terauchi_masatake"
+      ],
+      "civIds": [
+        "japan",
+        "joseon"
+      ],
+      "status": "검증 필요: 대한제국을 레일의 조선 ID로 연결했다"
+    },
+    {
+      "id": "chinese_revolution",
+      "summaryKo": "신해혁명으로 청 왕조가 무너지고 중화민국이 세워진다.",
+      "outcomeKo": "왕조 체제가 끝나고 공화국이 서지만 군벌이 나뉘어 다툰다.",
+      "flipKo": "혁명이 진압되어 청이 이어진다.",
+      "personIds": [
+        "sun_yatsen",
+        "yuan_shikai",
+        "puyi"
+      ],
+      "civIds": [
+        "qing",
+        "china_republic"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "wwi",
+      "summaryKo": "사라예보 사건을 계기로 유럽 강대국들이 두 진영으로 나뉘어 세계 대전을 벌인다.",
+      "outcomeKo": "연합국이 이기고 독일·오스트리아-헝가리·러시아·오스만 제국이 무너진다.",
+      "flipKo": "동맹국이 이기거나 전쟁이 일찍 끝나 제국들이 유지된다.",
+      "personIds": [
+        "wilhelm_ii",
+        "franz_joseph_i",
+        "nicholas_ii",
+        "wilson",
+        "clemenceau",
+        "lloyd_george"
+      ],
+      "civIds": [
+        "german_empire",
+        "austria_hungary",
+        "ottoman",
+        "england",
+        "france",
+        "russia",
+        "usa",
+        "serbia",
+        "italy"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "russian_revolution",
+      "summaryKo": "러시아에서 2월 혁명으로 황제가 물러난 뒤 볼셰비키가 권력을 잡는다.",
+      "outcomeKo": "소비에트 정부가 서고 내전을 거쳐 소련이 생긴다.",
+      "flipKo": "임시정부가 버텨 러시아가 의회제로 나아간다.",
+      "personIds": [
+        "lenin",
+        "trotsky",
+        "nicholas_ii"
+      ],
+      "civIds": [
+        "russia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "manchurian_incident",
+      "summaryKo": "일본 관동군이 만주에서 철도 폭파를 구실로 군사 행동을 벌인다.",
+      "outcomeKo": "일본이 만주를 점령하고 만주국을 세운다.",
+      "flipKo": "사건이 확대되지 않고 외교로 풀린다.",
+      "personIds": [
+        "ishiwara_kanji",
+        "zhang_xueliang",
+        "puyi"
+      ],
+      "civIds": [
+        "japan",
+        "china_republic"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "sino_japanese_full_war",
+      "summaryKo": "루거우차오 사건을 계기로 일본과 중국이 전면전에 들어간다.",
+      "outcomeKo": "전쟁이 8년 남짓 이어져 중국에 큰 피해를 남기고 태평양 전쟁으로 이어진다.",
+      "flipKo": "국지 충돌에서 멈추고 전면전이 일어나지 않는다.",
+      "personIds": [
+        "chiang_kaishek",
+        "hirohito"
+      ],
+      "civIds": [
+        "japan",
+        "china_republic"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "ww2_europe",
+      "summaryKo": "독일이 폴란드를 침공하고 영국과 프랑스가 독일에 선전포고한다.",
+      "outcomeKo": "유럽 전쟁이 시작되어 곧 세계 대전으로 번진다.",
+      "flipKo": "침공이 없거나 외교로 전쟁이 미뤄진다.",
+      "personIds": [
+        "hitler",
+        "neville_chamberlain",
+        "stalin"
+      ],
+      "civIds": [
+        "weimar_nazi",
+        "england",
+        "france",
+        "russia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "barbarossa",
+      "summaryKo": "독일이 소련을 기습 침공해 동부 전선이 열린다.",
+      "outcomeKo": "독일이 초반에 깊이 들어가지만 소련이 버텨 전쟁이 길어진다.",
+      "flipKo": "독일이 단기간에 승리하거나 침공이 없다.",
+      "personIds": [
+        "hitler",
+        "stalin"
+      ],
+      "civIds": [
+        "weimar_nazi",
+        "russia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "pearl_harbor",
+      "summaryKo": "일본이 하와이 진주만의 미국 해군기지를 공습한다.",
+      "outcomeKo": "미국이 전쟁에 뛰어들어 전쟁이 태평양 전체로 넓어진다.",
+      "flipKo": "공습이 없어 미국의 참전이 늦어진다.",
+      "personIds": [
+        "tojo",
+        "fdr",
+        "hirohito"
+      ],
+      "civIds": [
+        "japan",
+        "usa"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "stalingrad",
+      "summaryKo": "소련군이 스탈린그라드에서 독일 제6군을 포위해 항복시킨다.",
+      "outcomeKo": "독일의 동부 공세가 꺾이고 소련이 반격에 나선다.",
+      "flipKo": "독일이 이겨 남부 전선에서 계속 밀고 나간다.",
+      "personIds": [
+        "stalin",
+        "zhukov"
+      ],
+      "civIds": [
+        "russia",
+        "weimar_nazi"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "normandy",
+      "summaryKo": "연합군이 노르망디 해안에 상륙해 서유럽 전선을 연다.",
+      "outcomeKo": "연합군이 프랑스를 되찾고 독일을 동서 양쪽에서 압박한다.",
+      "flipKo": "상륙이 실패해 서유럽 전선이 늦어진다.",
+      "personIds": [
+        "eisenhower",
+        "montgomery",
+        "rommel"
+      ],
+      "civIds": [
+        "usa",
+        "england",
+        "weimar_nazi",
+        "france"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "ww2_end",
+      "summaryKo": "히로시마·나가사키 원폭 투하와 소련의 참전 뒤 일본이 항복해 제2차 세계 대전이 끝난다.",
+      "outcomeKo": "추축국이 패하고 미국과 소련 중심의 냉전 질서가 열린다.",
+      "flipKo": "전쟁이 더 길어지거나 다른 방식으로 끝난다.",
+      "personIds": [
+        "truman",
+        "stalin",
+        "hirohito"
+      ],
+      "civIds": [
+        "usa",
+        "japan",
+        "russia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "indian_independence",
+      "summaryKo": "영국령 인도가 인도와 파키스탄으로 갈라져 독립한다.",
+      "outcomeKo": "두 나라가 독립하지만 분할 과정에서 대규모 이주와 폭력이 일어난다.",
+      "flipKo": "하나의 인도로 독립하거나 분할이 없다.",
+      "personIds": [
+        "nehru",
+        "gandhi",
+        "jinnah"
+      ],
+      "civIds": [
+        "india",
+        "pakistan",
+        "british_india",
+        "england"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "israel_founding",
+      "summaryKo": "이스라엘이 독립을 선언하고 주변 아랍 국가들과 전쟁이 벌어진다.",
+      "outcomeKo": "이스라엘이 살아남고 많은 팔레스타인인이 난민이 된다.",
+      "flipKo": "이스라엘이 세워지지 못하거나 아랍 쪽이 이긴다.",
+      "personIds": [
+        "ben_gurion"
+      ],
+      "civIds": [
+        "israel",
+        "iraq"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "chinese_civil_war_end",
+      "summaryKo": "공산당이 중국 대륙을 장악하고 국민당 정부는 타이완으로 옮겨 간다.",
+      "outcomeKo": "중화인민공화국이 세워지고 중국이 둘로 나뉜다.",
+      "flipKo": "국민당이 대륙을 지켜 공산당이 패한다.",
+      "personIds": [
+        "mao_zedong",
+        "chiang_kaishek",
+        "zhou_enlai"
+      ],
+      "civIds": [
+        "prc",
+        "china_republic"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "korean_war",
+      "summaryKo": "북한이 남침하고 유엔군과 중국군이 참전해 한반도가 전쟁터가 된다.",
+      "outcomeKo": "휴전으로 전쟁이 멈추고 한반도는 분단이 굳어진다.",
+      "flipKo": "전쟁이 어느 한쪽의 승리로 끝나 한반도가 통일된다.",
+      "personIds": [
+        "kim_ilsung",
+        "rhee",
+        "macarthur",
+        "mao_zedong",
+        "truman"
+      ],
+      "civIds": [
+        "north_korea",
+        "south_korea",
+        "usa",
+        "prc"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "suez_crisis",
+      "summaryKo": "이집트가 수에즈 운하를 국유화하자 영국·프랑스·이스라엘이 이집트를 공격한다.",
+      "outcomeKo": "미국과 소련의 압력으로 세 나라가 물러나고 이집트가 운하를 지킨다.",
+      "flipKo": "공격이 성공해 운하가 서구 영향 아래 남는다.",
+      "personIds": [
+        "nasser",
+        "eisenhower"
+      ],
+      "civIds": [
+        "england",
+        "france",
+        "israel"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "cuban_missile_crisis",
+      "summaryKo": "소련이 쿠바에 미사일을 배치하자 미국이 해상 봉쇄로 맞서 핵전쟁 위기가 온다.",
+      "outcomeKo": "두 나라가 협상으로 미사일을 철수하며 핵전쟁을 피한다.",
+      "flipKo": "충돌이 커져 핵전쟁으로 번진다.",
+      "personIds": [
+        "kennedy",
+        "khrushchev",
+        "castro"
+      ],
+      "civIds": [
+        "usa",
+        "russia",
+        "cuba"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "vietnam_war",
+      "summaryKo": "미국이 베트남 전쟁에 대규모 지상군을 보내 개입을 크게 늘린다.",
+      "outcomeKo": "미국이 철수하고 북베트남이 이겨 베트남이 통일된다.",
+      "flipKo": "미국이 이겨 남베트남이 유지된다.",
+      "personIds": [
+        "lyndon_johnson",
+        "ho_chi_minh"
+      ],
+      "civIds": [
+        "vietnam",
+        "usa"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "cultural_revolution",
+      "summaryKo": "마오쩌둥이 문화대혁명을 일으켜 홍위병이 사회를 뒤흔든다.",
+      "outcomeKo": "약 10년의 혼란이 중국 사회와 경제에 큰 상처를 남긴다.",
+      "flipKo": "운동이 일찍 멈춰 혼란이 줄어든다.",
+      "personIds": [
+        "mao_zedong",
+        "zhou_enlai",
+        "deng_xiaoping"
+      ],
+      "civIds": [
+        "prc"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "six_day_war",
+      "summaryKo": "이스라엘이 이집트·시리아·요르단을 상대로 선제 공격에 나선다.",
+      "outcomeKo": "이스라엘이 크게 이겨 시나이·가자·서안·골란을 차지한다.",
+      "flipKo": "아랍 쪽이 이기거나 전쟁이 일어나지 않는다.",
+      "personIds": [
+        "nasser"
+      ],
+      "civIds": [
+        "israel"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "bangladesh_independence",
+      "summaryKo": "동파키스탄이 서파키스탄에 맞서 독립 전쟁을 벌이고 인도가 개입한다.",
+      "outcomeKo": "동파키스탄이 방글라데시로 독립한다.",
+      "flipKo": "독립이 좌절되어 파키스탄이 하나로 남는다.",
+      "personIds": [
+        "mujibur_rahman",
+        "yahya_khan",
+        "indira_gandhi"
+      ],
+      "civIds": [
+        "bangladesh",
+        "pakistan",
+        "india"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "china_reform",
+      "summaryKo": "덩샤오핑이 개혁개방을 내세워 시장 경제 요소를 들여온다.",
+      "outcomeKo": "중국 경제가 빠르게 성장한다.",
+      "flipKo": "개혁이 멈추거나 이전 체제가 이어진다.",
+      "personIds": [
+        "deng_xiaoping"
+      ],
+      "civIds": [
+        "prc"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "iranian_revolution",
+      "summaryKo": "이란에서 왕정이 무너지고 호메이니가 이끄는 이슬람 공화국이 선다.",
+      "outcomeKo": "이슬람 공화국이 서서 서구와 거리를 둔다.",
+      "flipKo": "왕정이 버텨 서구와의 관계가 이어진다.",
+      "personIds": [
+        "khomeini"
+      ],
+      "civIds": [
+        "iran"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "soviet_afghan_war",
+      "summaryKo": "소련이 아프가니스탄에 군대를 보내고 무장 세력이 맞선다.",
+      "outcomeKo": "소련이 수렁에 빠져 약 10년 만에 철수한다.",
+      "flipKo": "소련이 친소 정권을 지켜 아프가니스탄에 머문다.",
+      "personIds": [
+        "brezhnev",
+        "gorbachev"
+      ],
+      "civIds": [
+        "russia",
+        "afghanistan"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "iran_iraq_war",
+      "summaryKo": "이라크가 이란을 침공해 8년에 걸친 전쟁이 시작된다.",
+      "outcomeKo": "큰 피해만 남기고 뚜렷한 승패 없이 휴전한다.",
+      "flipKo": "한쪽이 결정적으로 이겨 지역 균형이 바뀐다.",
+      "personIds": [
+        "saddam",
+        "khomeini"
+      ],
+      "civIds": [
+        "iraq",
+        "iran"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "german_reunification",
+      "summaryKo": "동독 체제가 무너지는 가운데 동독과 서독이 하나가 된다.",
+      "outcomeKo": "독일이 통일되어 유럽의 중심 국가가 된다.",
+      "flipKo": "통일이 늦어지거나 두 독일이 따로 남는다.",
+      "personIds": [
+        "helmut_kohl",
+        "gorbachev"
+      ],
+      "civIds": [
+        "germany_fr"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "gulf_war",
+      "summaryKo": "이라크의 쿠웨이트 침공에 맞서 미국 주도의 다국적군이 이라크를 공격한다.",
+      "outcomeKo": "다국적군이 이라크군을 쿠웨이트에서 몰아낸다.",
+      "flipKo": "이라크가 쿠웨이트를 차지하거나 전쟁이 길어진다.",
+      "personIds": [
+        "bush_h",
+        "saddam"
+      ],
+      "civIds": [
+        "iraq",
+        "usa",
+        "saudi"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "soviet_collapse",
+      "summaryKo": "쿠데타 시도 이후 소련이 해체되어 공화국들이 독립한다.",
+      "outcomeKo": "소련이 사라지고 러시아 등 여러 독립 국가가 생긴다.",
+      "flipKo": "소련이 개혁으로 유지되거나 쿠데타가 성공한다.",
+      "personIds": [
+        "gorbachev",
+        "yeltsin"
+      ],
+      "civIds": [
+        "russia"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "september_11",
+      "summaryKo": "납치된 항공기들이 미국 건물을 들이받는 테러가 일어난다.",
+      "outcomeKo": "미국이 테러와의 전쟁을 선언하고 아프가니스탄을 공격한다.",
+      "flipKo": "테러가 막혀 전쟁으로 이어지지 않는다.",
+      "personIds": [
+        "bin_laden",
+        "bush_w"
+      ],
+      "civIds": [
+        "usa",
+        "afghanistan"
+      ],
+      "status": "검증 필요"
+    },
+    {
+      "id": "iraq_war",
+      "summaryKo": "미국 주도의 연합군이 이라크를 침공해 후세인 정권을 무너뜨린다.",
+      "outcomeKo": "정권이 무너지지만 이라크가 오랜 혼란에 빠진다.",
+      "flipKo": "침공이 없고 후세인 정권이 이어진다.",
+      "personIds": [
+        "bush_w",
+        "saddam",
+        "tony_blair"
+      ],
+      "civIds": [
+        "usa",
+        "iraq",
+        "england"
+      ],
+      "status": "검증 필요: 침공 근거와 평가는 여전히 논쟁 중이다"
+    },
+    {
+      "id": "crimea_annexation",
+      "summaryKo": "러시아가 크림 반도를 병합한다.",
+      "outcomeKo": "러시아가 크림을 실효 지배하지만 우크라이나와 많은 나라가 병합을 인정하지 않는다.",
+      "flipKo": "병합이 일어나지 않고 크림이 우크라이나에 남는다.",
+      "personIds": [
+        "putin"
+      ],
+      "civIds": [
+        "russia"
+      ],
+      "status": "검증 필요: 현대 사건이라 서술을 중립적으로 다듬어야 한다"
+    },
+    {
+      "id": "ukraine_war",
+      "summaryKo": "러시아가 우크라이나를 전면 침공하고 전쟁이 길어진다.",
+      "outcomeKo": "전쟁이 장기화되고 있으며 휴전 협상은 성과를 내지 못하고 있다.",
+      "flipKo": "침공이 없거나 빠르게 끝난다.",
+      "personIds": [
+        "putin",
+        "zelensky"
+      ],
+      "civIds": [
+        "russia"
+      ],
+      "status": "검증 필요: 진행 중인 사건이라 결과를 확정할 수 없다"
+    },
+    {
+      "id": "gaza_war",
+      "summaryKo": "하마스의 공격에 이스라엘이 가자 지구에서 대규모 군사 작전으로 맞선다.",
+      "outcomeKo": "2025년 10월 휴전이 발효됐지만 공습이 이어져 불안정한 상태다.",
+      "flipKo": "확전 없이 일찍 멈춘다.",
+      "personIds": [
+        "netanyahu",
+        "yahya_sinwar"
+      ],
+      "civIds": [
+        "israel",
+        "palestine"
+      ],
+      "status": "검증 필요: 진행 중인 사건이라 결과를 확정할 수 없다"
+    }
+  ]
+}

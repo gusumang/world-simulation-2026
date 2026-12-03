@@ -1,0 +1,15 @@
+{
+  "policies": [
+    { "id": "mobilization", "nameKo": "동원령", "group": "war_posture", "stages": [], "display": false },
+    { "id": "peace_first", "nameKo": "평화 우선", "group": "war_posture", "stages": [], "display": false },
+    { "id": "conscription", "nameKo": "징병제", "group": "conscription", "stages": [], "display": false },
+    { "id": "protectionism", "nameKo": "보호무역", "group": "trade_stance", "stages": [], "display": false },
+    { "id": "free_trade", "nameKo": "자유무역", "group": "trade_stance", "stages": [], "display": false },
+    { "id": "refugee_welcome", "nameKo": "난민 수용", "group": "refugees", "stages": [], "display": false },
+    { "id": "refugee_refusal", "nameKo": "난민 거부", "group": "refugees", "stages": [], "display": false },
+    { "id": "ration_relief", "nameKo": "배급·구호", "group": "ration", "stages": [], "display": false },
+    { "id": "crackdown", "nameKo": "치안 강화", "group": "crackdown", "stages": [], "display": false },
+    { "id": "slavery", "nameKo": "노예제", "group": "slavery", "stages": [], "display": true },
+    { "id": "censorship", "nameKo": "검열", "group": "press", "stages": [], "display": false }
+  ]
+}

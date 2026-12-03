@@ -1,0 +1,18 @@
+{
+    "name": "Earth.Unity",
+    "rootNamespace": "Earth.Unity",
+    "references": [
+        "Unity.InputSystem",
+        "glTFast"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Earth.Contracts.dll",
+        "Earth.Core.dll",
+        "Earth.Geo.dll",
+        "Earth.Stage.dll",
+        "Earth.Chronicle.dll",
+        "Newtonsoft.Json.dll"
+    ],
+    "autoReferenced": false
+}

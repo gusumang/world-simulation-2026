@@ -1,0 +1,99 @@
+regionId,kind,cultureId,fromYear,toYear,note
+central_plain,land,china,-40000,2026,
+yellow_river,land,china,-40000,2026,
+yangtze,land,china,-40000,2026,
+south_china,land,china,-40000,2026,
+korean_peninsula_north,land,korea,-40000,2026,
+korean_peninsula_south,land,korea,-40000,2026,
+japan_islands,land,japan,-40000,2026,
+tibetan_plateau,land,tibet,-40000,2026,
+mongolian_steppe,land,steppe,-40000,2026,
+chao_phraya,land,sea_mainland,-40000,2026,
+mekong_delta,land,sea_mainland,-40000,2026,
+angkor,land,sea_mainland,-40000,2026,
+irrawaddy,land,sea_mainland,-40000,2026,
+red_river,land,sea_mainland,-40000,2026,
+central_vietnam,land,sea_mainland,-40000,2026,
+indochina,land,sea_mainland,-40000,2026,
+java,land,sea_island,-40000,2026,
+malacca_strait,land,sea_island,-40000,2026,
+gangetic_plain,land,north_india,-40000,2026,
+indus_plain,land,north_india,-40000,2026,
+sindh,land,north_india,-40000,2026,
+gandhara,land,north_india,-40000,2026,
+bengal,land,north_india,-40000,2026,
+deccan,land,south_india,-40000,2026,
+tamil_south,land,south_india,-40000,2026,
+persia,land,iran,-40000,2026,
+afghanistan,land,iran,-40000,2026,
+transoxiana,land,iran,-40000,2026,
+mesopotamia,land,mesopotamia,-40000,2026,
+levant,land,mesopotamia,-40000,2026,
+arabia,land,arabia,-40000,2026,
+nile,land,egypt_nubia,-40000,2026,
+nubia,land,egypt_nubia,-40000,2026,
+north_africa,land,maghreb,-40000,2026,
+sahara,land,maghreb,-40000,2026,
+sahel,land,sahel,-40000,2026,
+lake_chad,land,sahel,-40000,2026,
+ethiopian_highlands,land,east_africa,-40000,2026,
+zimbabwe_plateau,land,southern_africa,-40000,2026,
+south_africa,land,southern_africa,-40000,2026,
+natal,land,southern_africa,-40000,2026,
+aegean,land,greek,-40000,2026,
+italy,land,rome_italy,-40000,2026,
+france,land,west_europe,-40000,2026,
+gaul,land,west_europe,-40000,2026,
+england,land,west_europe,-40000,2026,
+germany,land,west_europe,-40000,2026,
+low_countries,land,west_europe,-40000,2026,
+central_europe,land,west_europe,-40000,2026,
+iberia,land,iberia,-40000,2026,
+east_europe,land,slavic,-40000,2026,
+pannonia,land,slavic,-40000,2026,
+balkans,land,byzantine_balkans,-40000,2026,
+liaodong,land,china,-40000,-38,한·고구려 경계. 고구려 시기만 한반도 문화권으로 따로 지정
+liaodong,land,korea,-37,668,고구려(건국 -37)~멸망(668)
+liaodong,land,china,669,2026,
+manchuria,land,steppe,-40000,1600,툰구스계 유목·수렵 → 청(1636~) 이후 중국. 경계 연도 임시
+manchuria,land,china,1601,2026,
+tarim_basin,land,iran,-40000,1750,"오아시스 도시(실크로드, 이란·튀르크 혼합). 청 정복(1759) 임시"
+tarim_basin,land,china,1751,2026,
+anatolia,land,anatolia_turkic,-40000,-335,히타이트 → 헬레니즘·로마 속주 → 비잔티움 → 셀주크·오스만(만지케르트 1071)
+anatolia,land,greek,-334,329,
+anatolia,land,byzantine_balkans,330,1070,
+anatolia,land,anatolia_turkic,1071,2026,
+pontic_steppe,land,steppe,-40000,1549,러시아 남진(1550 임시)
+pontic_steppe,land,slavic,1550,2026,
+siberia,land,steppe,-40000,1599,러시아 시베리아 진출(1600 임시)
+siberia,land,slavic,1600,2026,
+north_america_east,land,north_america,-40000,1599,원주민 → 영국·프랑스 이주 사회
+north_america_east,land,anglo_america,1600,2026,
+mississippi,land,north_america,-40000,1799,카호키아 등 → 미국 팽창(1800 임시)
+mississippi,land,anglo_america,1800,2026,
+central_mexico,land,mesoamerica,-40000,1520,아즈텍 멸망 1521
+central_mexico,land,latin_america,1521,2026,
+gulf_mexico,land,mesoamerica,-40000,1520,
+gulf_mexico,land,latin_america,1521,2026,
+yucatan,land,mesoamerica,-40000,1540,마야 지역 정복은 1540년대 이후(임시)
+yucatan,land,latin_america,1541,2026,
+central_andes,land,andes,-40000,1531,잉카 정복 1532
+central_andes,land,latin_america,1532,2026,
+peruvian_coast,land,andes,-40000,1531,
+peruvian_coast,land,latin_america,1532,2026,
+caribbean,land,prehistoric_template,-40000,1491,타이노 등 원주민은 문화권 표 없음 → 선사 템플릿
+caribbean,land,latin_america,1492,2026,
+south_america,land,prehistoric_template,-40000,1499,대륙 전체 칸. 안데스는 central_andes 가 우선(더 작은 영역 우선 제안)
+south_america,land,latin_america,1500,2026,
+atlantic,sea,adjacent_land,-40000,2026,해안 칸은 인접 육지의 문화권을 따름(제안)
+baltic,sea,adjacent_land,-40000,2026,해안 칸은 인접 육지의 문화권을 따름(제안)
+black_sea,sea,adjacent_land,-40000,2026,해안 칸은 인접 육지의 문화권을 따름(제안)
+indian_ocean,sea,adjacent_land,-40000,2026,해안 칸은 인접 육지의 문화권을 따름(제안)
+mediterranean,sea,adjacent_land,-40000,2026,해안 칸은 인접 육지의 문화권을 따름(제안)
+north_sea,sea,adjacent_land,-40000,2026,해안 칸은 인접 육지의 문화권을 따름(제안)
+pacific,sea,adjacent_land,-40000,2026,해안 칸은 인접 육지의 문화권을 따름(제안)
+africa,land,none,-40000,2026,넓은 영역: 하위 지역의 문화권을 사용(이 영역 자체엔 지정 안 함)
+eurasia,land,none,-40000,2026,넓은 영역: 하위 지역의 문화권을 사용(이 영역 자체엔 지정 안 함)
+europe,land,none,-40000,2026,넓은 영역: 하위 지역의 문화권을 사용(이 영역 자체엔 지정 안 함)
+middle_east,land,none,-40000,2026,넓은 영역: 하위 지역의 문화권을 사용(이 영역 자체엔 지정 안 함)
+world,world,none,-40000,2026,넓은 영역: 하위 지역의 문화권을 사용(이 영역 자체엔 지정 안 함)
